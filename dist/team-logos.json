@@ -419,7 +419,7 @@
     "name": "CD Nacional de Madeira",
     "title": "C.D. Nacional",
     "missing": true,
-    "last_tried": "2026-08-31T17:47:44.151Z",
+    "last_tried": "2026-11-29T18:58:20.765Z",
     "error": "Request failed with status code 400"
   },
   "cd-universidad-catolica-chile": {
@@ -566,7 +566,7 @@
     "name": "Coventry City",
     "title": "Coventry City F.C.",
     "missing": true,
-    "last_tried": "2026-10-29T17:14:29.038Z",
+    "last_tried": "2026-11-29T18:58:12.871Z",
     "error": "Request failed with status code 400"
   },
   "cremonese": {
@@ -1113,7 +1113,7 @@
     "name": "Ipswich Town",
     "title": "Ipswich Town F.C.",
     "missing": true,
-    "last_tried": "2026-10-29T17:14:29.843Z",
+    "last_tried": "2026-11-29T18:58:13.638Z",
     "error": "Request failed with status code 400"
   },
   "jagiellonia-bia-ystok": {
@@ -1344,7 +1344,7 @@
     "name": "Maritimo",
     "title": "C.S. Marítimo",
     "missing": true,
-    "last_tried": "2026-10-03T15:01:42.726Z",
+    "last_tried": "2026-11-29T18:58:14.403Z",
     "error": "Request failed with status code 400"
   },
   "marseille": {
@@ -1871,7 +1871,7 @@
   "santa-clara": {
     "name": "Santa Clara",
     "missing": true,
-    "last_tried": "2026-10-15T15:26:11.145Z"
+    "last_tried": "2026-11-29T18:58:24.712Z"
   },
   "santos": {
     "name": "Santos",
@@ -2261,7 +2261,7 @@
     "name": "Watford",
     "title": "Watford F.C.",
     "missing": true,
-    "last_tried": "2026-10-27T16:08:24.644Z",
+    "last_tried": "2026-11-29T18:58:25.477Z",
     "error": "Request failed with status code 400"
   },
   "werder-bremen": {
