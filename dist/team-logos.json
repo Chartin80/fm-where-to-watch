@@ -835,14 +835,14 @@
     "name": "FC Viktoria Plzeň",
     "title": "FC Viktoria Plzeň",
     "missing": true,
-    "last_tried": "2026-10-31T15:56:16.323Z",
+    "last_tried": "2026-12-02T08:24:20.894Z",
     "error": "Request failed with status code 400"
   },
   "fenerbahce": {
     "name": "Fenerbahçe",
     "title": "Fenerbahçe S.K.",
     "missing": true,
-    "last_tried": "2026-10-31T15:56:06.799Z",
+    "last_tried": "2026-12-02T08:24:13.235Z",
     "error": "Request failed with status code 400"
   },
   "ferencvaros": {
@@ -870,7 +870,7 @@
     "name": "FK Bodø/Glimt",
     "title": "FK Bodø/Glimt",
     "missing": true,
-    "last_tried": "2026-10-31T15:55:58.226Z",
+    "last_tried": "2026-12-02T08:24:14.025Z",
     "error": "Request failed with status code 400"
   },
   "fk-borac-banja-luka": {
@@ -905,7 +905,7 @@
     "name": "Frosinone Calcio",
     "title": "Frosinone Calcio",
     "missing": true,
-    "last_tried": "2026-11-01T16:58:39.021Z",
+    "last_tried": "2026-12-02T08:23:55.944Z",
     "error": "Request failed with status code 400"
   },
   "fulham": {
@@ -996,7 +996,7 @@
     "name": "Hapoel Beer-Sheva FC",
     "title": "Hapoel Be'er Sheva F.C.",
     "missing": true,
-    "last_tried": "2026-10-31T15:56:21.883Z",
+    "last_tried": "2026-12-02T08:24:19.187Z",
     "error": "Request failed with status code 400"
   },
   "hapoel-tel-aviv": {
@@ -1190,7 +1190,7 @@
     "name": "LASK",
     "title": "LASK",
     "missing": true,
-    "last_tried": "2026-10-31T15:55:59.065Z",
+    "last_tried": "2026-12-02T08:24:12.445Z",
     "error": "Request failed with status code 400"
   },
   "lazio": {
@@ -1419,7 +1419,7 @@
     "name": "Monza",
     "title": "AC Monza",
     "missing": true,
-    "last_tried": "2026-11-01T16:58:42.336Z",
+    "last_tried": "2026-12-02T08:23:55.107Z",
     "error": "Request failed with status code 400"
   },
   "moreirense": {
@@ -1524,7 +1524,7 @@
     "name": "Omonia Nicosia",
     "title": "AC Omonia",
     "missing": true,
-    "last_tried": "2026-10-31T15:56:15.483Z",
+    "last_tried": "2026-12-02T08:24:20.032Z",
     "error": "Request failed with status code 400"
   },
   "orlando-city-sc": {
@@ -1845,7 +1845,7 @@
   "sabah": {
     "name": "Sabah",
     "missing": true,
-    "last_tried": "2026-10-31T15:56:14.644Z"
+    "last_tried": "2026-12-02T08:24:06.570Z"
   },
   "san-diego-fc": {
     "name": "San Diego FC",
@@ -1912,14 +1912,14 @@
     "name": "SC Paderborn",
     "title": "SC Paderborn 07",
     "missing": true,
-    "last_tried": "2026-11-01T16:58:41.491Z",
+    "last_tried": "2026-12-02T08:23:53.425Z",
     "error": "Request failed with status code 400"
   },
   "schalke-04": {
     "name": "Schalke 04",
     "title": "FC Schalke 04",
     "missing": true,
-    "last_tried": "2026-11-01T16:58:43.181Z",
+    "last_tried": "2026-12-02T08:23:56.782Z",
     "error": "Request failed with status code 400"
   },
   "scu-torreense": {
@@ -1993,7 +1993,7 @@
   "slovan-bratislava": {
     "name": "Slovan Bratislava",
     "missing": true,
-    "last_tried": "2026-10-31T15:56:05.868Z"
+    "last_tried": "2026-12-02T08:24:11.570Z"
   },
   "southampton": {
     "name": "Southampton",
@@ -2013,7 +2013,7 @@
     "name": "Sporting CP",
     "title": "Sporting CP",
     "missing": true,
-    "last_tried": "2026-11-01T16:58:39.862Z",
+    "last_tried": "2026-12-02T08:23:54.264Z",
     "error": "Request failed with status code 400"
   },
   "sporting-cristal": {
@@ -2069,7 +2069,7 @@
     "name": "SV Elversberg",
     "title": "SV Elversberg",
     "missing": true,
-    "last_tried": "2026-11-01T16:58:40.651Z",
+    "last_tried": "2026-12-02T08:23:57.639Z",
     "error": "Request failed with status code 400"
   },
   "swansea-city": {
@@ -2212,7 +2212,7 @@
     "name": "Venezia",
     "title": "Venezia FC",
     "missing": true,
-    "last_tried": "2026-11-01T16:58:38.181Z",
+    "last_tried": "2026-12-02T08:23:58.478Z",
     "error": "Request failed with status code 400"
   },
   "vfb-stuttgart": {
@@ -2233,7 +2233,7 @@
     "name": "Viking",
     "title": "Viking FK",
     "missing": true,
-    "last_tried": "2026-10-31T15:56:10.928Z",
+    "last_tried": "2026-12-02T08:24:02.770Z",
     "error": "Request failed with status code 400"
   },
   "vikingur": {
