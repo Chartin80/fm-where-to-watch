@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:24:20.900Z",
+  "generated_at": "2026-12-04T07:18:17.109Z",
   "source": "worldsoccertalk.com",
   "partial": false,
   "errors": [],
@@ -144,466 +144,6 @@
     }
   ],
   "matches": [
-    {
-      "id": "esp-laliga-202612021300-real-sociedad-vs-real-madrid",
-      "competition": "esp-laliga",
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "home_slug": "real-sociedad",
-      "away_slug": "real-madrid",
-      "kickoff_utc": "2026-12-02T18:00:00.000Z",
-      "kickoff_et": "2026-12-02T13:00",
-      "channels": [
-        {
-          "slug": "other:espn2",
-          "label": "ESPN2",
-          "tier": 4
-        },
-        {
-          "slug": "espn-dep",
-          "label": "ESPN Deportes",
-          "tier": 2
-        },
-        {
-          "slug": "espn-plus",
-          "label": "ESPN+",
-          "tier": 3
-        },
-        {
-          "slug": "fubo",
-          "label": "Fubo",
-          "tier": 3
-        },
-        {
-          "slug": "other:directv-stream",
-          "label": "DirecTV Stream",
-          "tier": 4
-        },
-        {
-          "slug": "other:sling-orange",
-          "label": "Sling Orange",
-          "tier": 4
-        },
-        {
-          "slug": "other:hulu-live-tv",
-          "label": "Hulu + Live TV",
-          "tier": 4
-        }
-      ],
-      "channels_raw": "ESPN2, ESPN Deportes, ESPN+, Fubo, DirecTV Stream, Sling Orange, Hulu + Live TV"
-    },
-    {
-      "id": "eng-premier-202612021430-manchester-city-vs-leeds-united",
-      "competition": "eng-premier",
-      "home": "Manchester City",
-      "away": "Leeds United",
-      "home_slug": "manchester-city",
-      "away_slug": "leeds-united",
-      "kickoff_utc": "2026-12-02T19:30:00.000Z",
-      "kickoff_et": "2026-12-02T14:30",
-      "channels": [
-        {
-          "slug": "other:nbcsn",
-          "label": "NBCSN",
-          "tier": 4
-        },
-        {
-          "slug": "fubo",
-          "label": "Fubo",
-          "tier": 3
-        },
-        {
-          "slug": "peacock",
-          "label": "Peacock",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "NBCSN, Fubo, Peacock Premium"
-    },
-    {
-      "id": "eng-premier-202612021430-liverpool-vs-sunderland",
-      "competition": "eng-premier",
-      "home": "Liverpool",
-      "away": "Sunderland",
-      "home_slug": "liverpool",
-      "away_slug": "sunderland",
-      "kickoff_utc": "2026-12-02T19:30:00.000Z",
-      "kickoff_et": "2026-12-02T14:30",
-      "channels": [
-        {
-          "slug": "usa",
-          "label": "USA Network",
-          "tier": 2
-        },
-        {
-          "slug": "other:universo",
-          "label": "Universo",
-          "tier": 4
-        },
-        {
-          "slug": "other:directv-stream",
-          "label": "DirecTV Stream",
-          "tier": 4
-        },
-        {
-          "slug": "other:sling-blue",
-          "label": "Sling Blue",
-          "tier": 4
-        },
-        {
-          "slug": "other:hulu-live-tv",
-          "label": "Hulu + Live TV",
-          "tier": 4
-        },
-        {
-          "slug": "fubo",
-          "label": "Fubo",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "USA Network, Universo, DirecTV Stream, Sling Blue, Hulu + Live TV, Fubo Latino"
-    },
-    {
-      "id": "eng-premier-202612021430-chelsea-vs-crystal-palace",
-      "competition": "eng-premier",
-      "home": "Chelsea",
-      "away": "Crystal Palace",
-      "home_slug": "chelsea",
-      "away_slug": "crystal-palace",
-      "kickoff_utc": "2026-12-02T19:30:00.000Z",
-      "kickoff_et": "2026-12-02T14:30",
-      "channels": [
-        {
-          "slug": "other:nbcsn",
-          "label": "NBCSN",
-          "tier": 4
-        },
-        {
-          "slug": "fubo",
-          "label": "Fubo",
-          "tier": 3
-        },
-        {
-          "slug": "peacock",
-          "label": "Peacock",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "NBCSN, Fubo, Peacock Premium"
-    },
-    {
-      "id": "eng-premier-202612021430-hull-city-vs-nottingham-forest",
-      "competition": "eng-premier",
-      "home": "Hull City",
-      "away": "Nottingham Forest",
-      "home_slug": "hull-city",
-      "away_slug": "nottingham-forest",
-      "kickoff_utc": "2026-12-02T19:30:00.000Z",
-      "kickoff_et": "2026-12-02T14:30",
-      "channels": [
-        {
-          "slug": "other:nbcsn",
-          "label": "NBCSN",
-          "tier": 4
-        },
-        {
-          "slug": "fubo",
-          "label": "Fubo",
-          "tier": 3
-        },
-        {
-          "slug": "peacock",
-          "label": "Peacock",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "NBCSN, Fubo, Peacock Premium"
-    },
-    {
-      "id": "eng-premier-202612021515-aston-villa-vs-everton",
-      "competition": "eng-premier",
-      "home": "Aston Villa",
-      "away": "Everton",
-      "home_slug": "aston-villa",
-      "away_slug": "everton",
-      "kickoff_utc": "2026-12-02T20:15:00.000Z",
-      "kickoff_et": "2026-12-02T15:15",
-      "channels": [
-        {
-          "slug": "other:nbcsn",
-          "label": "NBCSN",
-          "tier": 4
-        },
-        {
-          "slug": "fubo",
-          "label": "Fubo",
-          "tier": 3
-        },
-        {
-          "slug": "other:directv-stream",
-          "label": "DirecTV Stream",
-          "tier": 4
-        }
-      ],
-      "channels_raw": "NBCSN, Fubo, DirecTV Stream"
-    },
-    {
-      "id": "eng-premier-202612021515-newcastle-united-vs-manchester-united",
-      "competition": "eng-premier",
-      "home": "Newcastle United",
-      "away": "Manchester United",
-      "home_slug": "newcastle-united",
-      "away_slug": "manchester-united",
-      "kickoff_utc": "2026-12-02T20:15:00.000Z",
-      "kickoff_et": "2026-12-02T15:15",
-      "channels": [
-        {
-          "slug": "other:nbcsn",
-          "label": "NBCSN",
-          "tier": 4
-        },
-        {
-          "slug": "fubo",
-          "label": "Fubo",
-          "tier": 3
-        },
-        {
-          "slug": "peacock",
-          "label": "Peacock",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "NBCSN, Fubo, Peacock Premium"
-    },
-    {
-      "id": "eng-premier-202612021515-afc-bournemouth-vs-brighton-and-hove-albion",
-      "competition": "eng-premier",
-      "home": "AFC Bournemouth",
-      "away": "Brighton & Hove Albion",
-      "home_slug": "afc-bournemouth",
-      "away_slug": "brighton-and-hove-albion",
-      "kickoff_utc": "2026-12-02T20:15:00.000Z",
-      "kickoff_et": "2026-12-02T15:15",
-      "channels": [
-        {
-          "slug": "other:nbcsn",
-          "label": "NBCSN",
-          "tier": 4
-        },
-        {
-          "slug": "fubo",
-          "label": "Fubo",
-          "tier": 3
-        },
-        {
-          "slug": "peacock",
-          "label": "Peacock",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "NBCSN, Fubo, Peacock Premium"
-    },
-    {
-      "id": "eng-premier-202612021515-brentford-vs-arsenal",
-      "competition": "eng-premier",
-      "home": "Brentford",
-      "away": "Arsenal",
-      "home_slug": "brentford",
-      "away_slug": "arsenal",
-      "kickoff_utc": "2026-12-02T20:15:00.000Z",
-      "kickoff_et": "2026-12-02T15:15",
-      "channels": [
-        {
-          "slug": "other:nbcsn",
-          "label": "NBCSN",
-          "tier": 4
-        },
-        {
-          "slug": "fubo",
-          "label": "Fubo",
-          "tier": 3
-        },
-        {
-          "slug": "peacock",
-          "label": "Peacock",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "NBCSN, Fubo, Peacock Premium"
-    },
-    {
-      "id": "esp-laliga-202612021530-barcelona-vs-atletico-madrid",
-      "competition": "esp-laliga",
-      "home": "Barcelona",
-      "away": "Atlético Madrid",
-      "home_slug": "barcelona",
-      "away_slug": "atletico-madrid",
-      "kickoff_utc": "2026-12-02T20:30:00.000Z",
-      "kickoff_et": "2026-12-02T15:30",
-      "channels": [
-        {
-          "slug": "other:espn2",
-          "label": "ESPN2",
-          "tier": 4
-        },
-        {
-          "slug": "espn-dep",
-          "label": "ESPN Deportes",
-          "tier": 2
-        },
-        {
-          "slug": "espn-plus",
-          "label": "ESPN+",
-          "tier": 3
-        },
-        {
-          "slug": "fubo",
-          "label": "Fubo",
-          "tier": 3
-        },
-        {
-          "slug": "other:directv-stream",
-          "label": "DirecTV Stream",
-          "tier": 4
-        },
-        {
-          "slug": "other:sling-orange",
-          "label": "Sling Orange",
-          "tier": 4
-        },
-        {
-          "slug": "other:hulu-live-tv",
-          "label": "Hulu + Live TV",
-          "tier": 4
-        }
-      ],
-      "channels_raw": "ESPN2, ESPN Deportes, ESPN+, Fubo, DirecTV Stream, Sling Orange, Hulu + Live TV"
-    },
-    {
-      "id": "usa-mls-202612021900-new-england-revolution-vs-philadelphia-union",
-      "competition": "usa-mls",
-      "home": "New England Revolution",
-      "away": "Philadelphia Union",
-      "home_slug": "new-england-revolution",
-      "away_slug": "philadelphia-union",
-      "kickoff_utc": "2026-12-03T00:00:00.000Z",
-      "kickoff_et": "2026-12-02T19:00",
-      "channels": [
-        {
-          "slug": "apple",
-          "label": "Apple TV",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "Apple TV"
-    },
-    {
-      "id": "usa-mls-202612022030-st-louis-city-sc-vs-lafc",
-      "competition": "usa-mls",
-      "home": "St. Louis City SC",
-      "away": "LAFC",
-      "home_slug": "st-louis-city-sc",
-      "away_slug": "lafc",
-      "kickoff_utc": "2026-12-03T01:30:00.000Z",
-      "kickoff_et": "2026-12-02T20:30",
-      "channels": [
-        {
-          "slug": "apple",
-          "label": "Apple TV",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "Apple TV"
-    },
-    {
-      "id": "mex-ligamx-202612022100-toluca-vs-cruz-azul",
-      "competition": "mex-ligamx",
-      "home": "Toluca",
-      "away": "Cruz Azul",
-      "home_slug": "toluca",
-      "away_slug": "cruz-azul",
-      "kickoff_utc": "2026-12-03T02:00:00.000Z",
-      "kickoff_et": "2026-12-02T21:00",
-      "channels": [
-        {
-          "slug": "tudn",
-          "label": "TUDN",
-          "tier": 2
-        },
-        {
-          "slug": "other:directv-stream",
-          "label": "DirecTV Stream",
-          "tier": 4
-        },
-        {
-          "slug": "other:hulu-live-tv",
-          "label": "Hulu + Live TV",
-          "tier": 4
-        }
-      ],
-      "channels_raw": "TUDN, DirecTV Stream, Hulu + Live TV"
-    },
-    {
-      "id": "usa-mls-202612022200-san-jose-earthquakes-vs-houston-dynamo",
-      "competition": "usa-mls",
-      "home": "San Jose Earthquakes",
-      "away": "Houston Dynamo",
-      "home_slug": "san-jose-earthquakes",
-      "away_slug": "houston-dynamo",
-      "kickoff_utc": "2026-12-03T03:00:00.000Z",
-      "kickoff_et": "2026-12-02T22:00",
-      "channels": [
-        {
-          "slug": "apple",
-          "label": "Apple TV",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "Apple TV"
-    },
-    {
-      "id": "eng-premier-202612031500-tottenham-hotspur-vs-fulham",
-      "competition": "eng-premier",
-      "home": "Tottenham Hotspur",
-      "away": "Fulham",
-      "home_slug": "tottenham-hotspur",
-      "away_slug": "fulham",
-      "kickoff_utc": "2026-12-03T20:00:00.000Z",
-      "kickoff_et": "2026-12-03T15:00",
-      "channels": [
-        {
-          "slug": "usa",
-          "label": "USA Network",
-          "tier": 2
-        },
-        {
-          "slug": "other:universo",
-          "label": "Universo",
-          "tier": 4
-        },
-        {
-          "slug": "other:directv-stream",
-          "label": "DirecTV Stream",
-          "tier": 4
-        },
-        {
-          "slug": "other:sling-blue",
-          "label": "Sling Blue",
-          "tier": 4
-        },
-        {
-          "slug": "other:hulu-live-tv",
-          "label": "Hulu + Live TV",
-          "tier": 4
-        },
-        {
-          "slug": "fubo",
-          "label": "Fubo",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "USA Network, Universo, DirecTV Stream, Sling Blue, Hulu + Live TV, Fubo Latino"
-    },
     {
       "id": "mex-ligamx-202612032200-monterrey-vs-chivas-de-guadalajara",
       "competition": "mex-ligamx",
@@ -859,12 +399,22 @@
       "kickoff_et": "2026-12-05T07:30",
       "channels": [
         {
+          "slug": "cbs",
+          "label": "CBS",
+          "tier": 1
+        },
+        {
           "slug": "paramount",
           "label": "Paramount+",
           "tier": 3
+        },
+        {
+          "slug": "other:amazon-prime-video",
+          "label": "Amazon Prime Video",
+          "tier": 4
         }
       ],
-      "channels_raw": "Paramount+"
+      "channels_raw": "CBS Sports Golazo Network, Paramount+, Amazon Prime Video"
     },
     {
       "id": "eng-champ-202612050730-bolton-wanderers-vs-blackburn-rovers",
@@ -1076,6 +626,34 @@
       "channels_raw": "Fandango, Peacock Premium"
     },
     {
+      "id": "eng-premier-202612051000-aston-villa-vs-crystal-palace",
+      "competition": "eng-premier",
+      "home": "Aston Villa",
+      "away": "Crystal Palace",
+      "home_slug": "aston-villa",
+      "away_slug": "crystal-palace",
+      "kickoff_utc": "2026-12-05T15:00:00.000Z",
+      "kickoff_et": "2026-12-05T10:00",
+      "channels": [
+        {
+          "slug": "other:nbcsn",
+          "label": "NBCSN",
+          "tier": 4
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "NBCSN, Fubo, Peacock Premium"
+    },
+    {
       "id": "eng-premier-202612051000-afc-bournemouth-vs-hull-city",
       "competition": "eng-premier",
       "home": "AFC Bournemouth",
@@ -1175,34 +753,6 @@
       "channels_raw": "NBCSN, Fubo, Peacock Premium"
     },
     {
-      "id": "eng-premier-202612051000-aston-villa-vs-crystal-palace",
-      "competition": "eng-premier",
-      "home": "Aston Villa",
-      "away": "Crystal Palace",
-      "home_slug": "aston-villa",
-      "away_slug": "crystal-palace",
-      "kickoff_utc": "2026-12-05T15:00:00.000Z",
-      "kickoff_et": "2026-12-05T10:00",
-      "channels": [
-        {
-          "slug": "other:nbcsn",
-          "label": "NBCSN",
-          "tier": 4
-        },
-        {
-          "slug": "fubo",
-          "label": "Fubo",
-          "tier": 3
-        },
-        {
-          "slug": "peacock",
-          "label": "Peacock",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "NBCSN, Fubo, Peacock Premium"
-    },
-    {
       "id": "eng-champ-202612051000-charlton-athletic-vs-birmingham-city",
       "competition": "eng-champ",
       "home": "Charlton Athletic",
@@ -1269,12 +819,22 @@
       "kickoff_et": "2026-12-05T10:00",
       "channels": [
         {
+          "slug": "cbs",
+          "label": "CBS",
+          "tier": 1
+        },
+        {
           "slug": "paramount",
           "label": "Paramount+",
           "tier": 3
+        },
+        {
+          "slug": "other:amazon-prime-video",
+          "label": "Amazon Prime Video",
+          "tier": 4
         }
       ],
-      "channels_raw": "Paramount+"
+      "channels_raw": "CBS Sports Golazo Network, Paramount+, Amazon Prime Video"
     },
     {
       "id": "esp-laliga-202612051015-rayo-vallecano-vs-levante",
@@ -1348,9 +908,34 @@
       "kickoff_et": "2026-12-05T12:00",
       "channels": [
         {
+          "slug": "cbs",
+          "label": "CBS",
+          "tier": 1
+        },
+        {
+          "slug": "telemundo",
+          "label": "Telemundo",
+          "tier": 2
+        },
+        {
           "slug": "paramount",
           "label": "Paramount+",
           "tier": 3
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "other:hulu-live-tv",
+          "label": "Hulu + Live TV",
+          "tier": 4
         },
         {
           "slug": "peacock",
@@ -1358,7 +943,7 @@
           "tier": 3
         }
       ],
-      "channels_raw": "Paramount+, Peacock Premium"
+      "channels_raw": "CBS, Telemundo, Paramount+, Fubo, DirecTV Stream, Hulu + Live TV, Peacock Premium"
     },
     {
       "id": "eng-premier-202612051230-nottingham-forest-vs-brighton-and-hove-albion",
@@ -1503,12 +1088,32 @@
           "tier": 3
         },
         {
+          "slug": "telemundo",
+          "label": "Telemundo",
+          "tier": 2
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "other:hulu-live-tv",
+          "label": "Hulu + Live TV",
+          "tier": 4
+        },
+        {
           "slug": "peacock",
           "label": "Peacock",
           "tier": 3
         }
       ],
-      "channels_raw": "Paramount+, Peacock Premium"
+      "channels_raw": "Paramount+, Telemundo, Fubo, DirecTV Stream, Hulu + Live TV, Peacock Premium"
     },
     {
       "id": "eng-premier-202612051500-brentford-vs-manchester-city",
@@ -1572,11 +1177,11 @@
       "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
     },
     {
-      "id": "usa-mls-202612051930-tbd-vs-columbus-crew",
+      "id": "usa-mls-202612051930-new-england-revolution-vs-columbus-crew",
       "competition": "usa-mls",
-      "home": "TBD",
+      "home": "New England Revolution",
       "away": "Columbus Crew",
-      "home_slug": "tbd",
+      "home_slug": "new-england-revolution",
       "away_slug": "columbus-crew",
       "kickoff_utc": "2026-12-06T00:30:00.000Z",
       "kickoff_et": "2026-12-05T19:30",
@@ -1988,9 +1593,19 @@
       "kickoff_et": "2026-12-06T12:00",
       "channels": [
         {
+          "slug": "cbs",
+          "label": "CBS",
+          "tier": 1
+        },
+        {
           "slug": "paramount",
           "label": "Paramount+",
           "tier": 3
+        },
+        {
+          "slug": "other:amazon-prime-video",
+          "label": "Amazon Prime Video",
+          "tier": 4
         },
         {
           "slug": "peacock",
@@ -1998,7 +1613,7 @@
           "tier": 3
         }
       ],
-      "channels_raw": "Paramount+, Peacock Premium"
+      "channels_raw": "CBS Sports Golazo Network, Paramount+, Amazon Prime Video, Peacock Premium"
     },
     {
       "id": "usa-mls-202612061200-charlotte-fc-vs-fc-cincinnati",
@@ -2067,12 +1682,32 @@
           "tier": 3
         },
         {
+          "slug": "telemundo",
+          "label": "Telemundo",
+          "tier": 2
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "other:hulu-live-tv",
+          "label": "Hulu + Live TV",
+          "tier": 4
+        },
+        {
           "slug": "peacock",
           "label": "Peacock",
           "tier": 3
         }
       ],
-      "channels_raw": "Paramount+, Peacock Premium"
+      "channels_raw": "Paramount+, Telemundo, Fubo, DirecTV Stream, Hulu + Live TV, Peacock Premium"
     },
     {
       "id": "esp-laliga-202612061500-atletico-madrid-vs-real-betis",
@@ -2108,12 +1743,12 @@
       "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
     },
     {
-      "id": "usa-mls-202612061530-fc-dallas-vs-tbd",
+      "id": "usa-mls-202612061530-fc-dallas-vs-st-louis-city-sc",
       "competition": "usa-mls",
       "home": "FC Dallas",
-      "away": "TBD",
+      "away": "St. Louis City SC",
       "home_slug": "fc-dallas",
-      "away_slug": "tbd",
+      "away_slug": "st-louis-city-sc",
       "kickoff_utc": "2026-12-06T20:30:00.000Z",
       "kickoff_et": "2026-12-06T15:30",
       "channels": [
@@ -2156,12 +1791,12 @@
       "channels_raw": "FS1, FOX Deportes, Apple TV, Fubo, DirecTV Stream, Sling Blue, Hulu + Live TV"
     },
     {
-      "id": "usa-mls-202612061830-vancouver-whitecaps-vs-tbd",
+      "id": "usa-mls-202612061830-vancouver-whitecaps-vs-san-jose-earthquakes",
       "competition": "usa-mls",
       "home": "Vancouver Whitecaps",
-      "away": "TBD",
+      "away": "San Jose Earthquakes",
       "home_slug": "vancouver-whitecaps",
-      "away_slug": "tbd",
+      "away_slug": "san-jose-earthquakes",
       "kickoff_utc": "2026-12-06T23:30:00.000Z",
       "kickoff_et": "2026-12-06T18:30",
       "channels": [
@@ -2222,8 +1857,33 @@
       "kickoff_et": "2026-12-07T12:30",
       "channels": [
         {
+          "slug": "cbs",
+          "label": "CBS",
+          "tier": 1
+        },
+        {
+          "slug": "other:universo",
+          "label": "Universo",
+          "tier": 4
+        },
+        {
           "slug": "paramount",
           "label": "Paramount+",
+          "tier": 3
+        },
+        {
+          "slug": "other:amazon-prime-video",
+          "label": "Amazon Prime Video",
+          "tier": 4
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
           "tier": 3
         },
         {
@@ -2232,7 +1892,7 @@
           "tier": 3
         }
       ],
-      "channels_raw": "Paramount+, Peacock Premium"
+      "channels_raw": "CBS Sports Golazo Network, Universo, Paramount+, Amazon Prime Video, DirecTV Stream, Fubo Latino, Peacock Premium"
     },
     {
       "id": "ita-seriea-202612071445-fiorentina-vs-cagliari",
@@ -2245,8 +1905,33 @@
       "kickoff_et": "2026-12-07T14:45",
       "channels": [
         {
+          "slug": "cbs",
+          "label": "CBS",
+          "tier": 1
+        },
+        {
+          "slug": "other:universo",
+          "label": "Universo",
+          "tier": 4
+        },
+        {
           "slug": "paramount",
           "label": "Paramount+",
+          "tier": 3
+        },
+        {
+          "slug": "other:amazon-prime-video",
+          "label": "Amazon Prime Video",
+          "tier": 4
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
           "tier": 3
         },
         {
@@ -2255,7 +1940,7 @@
           "tier": 3
         }
       ],
-      "channels_raw": "Paramount+, Peacock Premium"
+      "channels_raw": "CBS Sports Golazo Network, Universo, Paramount+, Amazon Prime Video, DirecTV Stream, Fubo Latino, Peacock Premium"
     },
     {
       "id": "esp-laliga-202612071500-sevilla-fc-vs-malaga-cf",
@@ -2391,98 +2076,6 @@
       "channels_raw": "Paramount+"
     },
     {
-      "id": "uefa-ucl-202612081500-aek-athens-vs-galatasaray",
-      "competition": "uefa-ucl",
-      "home": "AEK Athens",
-      "away": "Galatasaray",
-      "home_slug": "aek-athens",
-      "away_slug": "galatasaray",
-      "kickoff_utc": "2026-12-08T20:00:00.000Z",
-      "kickoff_et": "2026-12-08T15:00",
-      "channels": [
-        {
-          "slug": "paramount",
-          "label": "Paramount+",
-          "tier": 3
-        },
-        {
-          "slug": "vix",
-          "label": "ViX",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "Paramount+, ViX"
-    },
-    {
-      "id": "uefa-ucl-202612081500-as-roma-vs-sporting-cp",
-      "competition": "uefa-ucl",
-      "home": "AS Roma",
-      "away": "Sporting CP",
-      "home_slug": "as-roma",
-      "away_slug": "sporting-cp",
-      "kickoff_utc": "2026-12-08T20:00:00.000Z",
-      "kickoff_et": "2026-12-08T15:00",
-      "channels": [
-        {
-          "slug": "paramount",
-          "label": "Paramount+",
-          "tier": 3
-        },
-        {
-          "slug": "vix",
-          "label": "ViX",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "Paramount+, ViX"
-    },
-    {
-      "id": "uefa-ucl-202612081500-aston-villa-vs-paris-saint-germain",
-      "competition": "uefa-ucl",
-      "home": "Aston Villa",
-      "away": "Paris Saint-Germain",
-      "home_slug": "aston-villa",
-      "away_slug": "paris-saint-germain",
-      "kickoff_utc": "2026-12-08T20:00:00.000Z",
-      "kickoff_et": "2026-12-08T15:00",
-      "channels": [
-        {
-          "slug": "paramount",
-          "label": "Paramount+",
-          "tier": 3
-        },
-        {
-          "slug": "other:dazn",
-          "label": "DAZN",
-          "tier": 4
-        }
-      ],
-      "channels_raw": "Paramount+, DAZN"
-    },
-    {
-      "id": "uefa-ucl-202612081500-barcelona-vs-manchester-city",
-      "competition": "uefa-ucl",
-      "home": "Barcelona",
-      "away": "Manchester City",
-      "home_slug": "barcelona",
-      "away_slug": "manchester-city",
-      "kickoff_utc": "2026-12-08T20:00:00.000Z",
-      "kickoff_et": "2026-12-08T15:00",
-      "channels": [
-        {
-          "slug": "paramount",
-          "label": "Paramount+",
-          "tier": 3
-        },
-        {
-          "slug": "vix",
-          "label": "ViX",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "Paramount+, ViX"
-    },
-    {
       "id": "uefa-ucl-202612081500-bayern-munich-vs-slavia-prague",
       "competition": "uefa-ucl",
       "home": "Bayern Munich",
@@ -2529,6 +2122,49 @@
       "channels_raw": "Paramount+, ViX"
     },
     {
+      "id": "uefa-ucl-202612081500-as-roma-vs-sporting-cp",
+      "competition": "uefa-ucl",
+      "home": "AS Roma",
+      "away": "Sporting CP",
+      "home_slug": "as-roma",
+      "away_slug": "sporting-cp",
+      "kickoff_utc": "2026-12-08T20:00:00.000Z",
+      "kickoff_et": "2026-12-08T15:00",
+      "channels": [
+        {
+          "slug": "cbssn",
+          "label": "CBS Sports Net",
+          "tier": 2
+        },
+        {
+          "slug": "paramount",
+          "label": "Paramount+",
+          "tier": 3
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "other:hulu-live-tv",
+          "label": "Hulu + Live TV",
+          "tier": 4
+        },
+        {
+          "slug": "vix",
+          "label": "ViX",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "CBS Sports Network, Paramount+, Fubo, DirecTV Stream, Hulu + Live TV, ViX"
+    },
+    {
       "id": "uefa-ucl-202612081500-napoli-vs-club-brugge",
       "competition": "uefa-ucl",
       "home": "Napoli",
@@ -2552,12 +2188,81 @@
       "channels_raw": "Paramount+, ViX"
     },
     {
-      "id": "uefa-ucl-202612091245-real-betis-vs-como-1907",
+      "id": "uefa-ucl-202612081500-aek-athens-vs-galatasaray",
       "competition": "uefa-ucl",
-      "home": "Real Betis",
-      "away": "Como 1907",
-      "home_slug": "real-betis",
-      "away_slug": "como-1907",
+      "home": "AEK Athens",
+      "away": "Galatasaray",
+      "home_slug": "aek-athens",
+      "away_slug": "galatasaray",
+      "kickoff_utc": "2026-12-08T20:00:00.000Z",
+      "kickoff_et": "2026-12-08T15:00",
+      "channels": [
+        {
+          "slug": "paramount",
+          "label": "Paramount+",
+          "tier": 3
+        },
+        {
+          "slug": "vix",
+          "label": "ViX",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "Paramount+, ViX"
+    },
+    {
+      "id": "uefa-ucl-202612081500-barcelona-vs-manchester-city",
+      "competition": "uefa-ucl",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "home_slug": "barcelona",
+      "away_slug": "manchester-city",
+      "kickoff_utc": "2026-12-08T20:00:00.000Z",
+      "kickoff_et": "2026-12-08T15:00",
+      "channels": [
+        {
+          "slug": "paramount",
+          "label": "Paramount+",
+          "tier": 3
+        },
+        {
+          "slug": "vix",
+          "label": "ViX",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "Paramount+, ViX"
+    },
+    {
+      "id": "uefa-ucl-202612081500-aston-villa-vs-paris-saint-germain",
+      "competition": "uefa-ucl",
+      "home": "Aston Villa",
+      "away": "Paris Saint-Germain",
+      "home_slug": "aston-villa",
+      "away_slug": "paris-saint-germain",
+      "kickoff_utc": "2026-12-08T20:00:00.000Z",
+      "kickoff_et": "2026-12-08T15:00",
+      "channels": [
+        {
+          "slug": "paramount",
+          "label": "Paramount+",
+          "tier": 3
+        },
+        {
+          "slug": "other:dazn",
+          "label": "DAZN",
+          "tier": 4
+        }
+      ],
+      "channels_raw": "Paramount+, DAZN"
+    },
+    {
+      "id": "uefa-ucl-202612091245-slovan-bratislava-vs-shakhtar-donetsk",
+      "competition": "uefa-ucl",
+      "home": "Slovan Bratislava",
+      "away": "Shakhtar Donetsk",
+      "home_slug": "slovan-bratislava",
+      "away_slug": "shakhtar-donetsk",
       "kickoff_utc": "2026-12-09T17:45:00.000Z",
       "kickoff_et": "2026-12-09T12:45",
       "channels": [
@@ -2575,12 +2280,12 @@
       "channels_raw": "Paramount+, ViX"
     },
     {
-      "id": "uefa-ucl-202612091245-slovan-bratislava-vs-shakhtar-donetsk",
+      "id": "uefa-ucl-202612091245-real-betis-vs-como-1907",
       "competition": "uefa-ucl",
-      "home": "Slovan Bratislava",
-      "away": "Shakhtar Donetsk",
-      "home_slug": "slovan-bratislava",
-      "away_slug": "shakhtar-donetsk",
+      "home": "Real Betis",
+      "away": "Como 1907",
+      "home_slug": "real-betis",
+      "away_slug": "como-1907",
       "kickoff_utc": "2026-12-09T17:45:00.000Z",
       "kickoff_et": "2026-12-09T12:45",
       "channels": [
@@ -2667,6 +2372,72 @@
       "channels_raw": "Paramount+"
     },
     {
+      "id": "uefa-ucl-202612091500-lens-vs-fk-bod-glimt",
+      "competition": "uefa-ucl",
+      "home": "Lens",
+      "away": "FK Bodø/Glimt",
+      "home_slug": "lens",
+      "away_slug": "fk-bod-glimt",
+      "kickoff_utc": "2026-12-09T20:00:00.000Z",
+      "kickoff_et": "2026-12-09T15:00",
+      "channels": [
+        {
+          "slug": "cbssn",
+          "label": "CBS Sports Net",
+          "tier": 2
+        },
+        {
+          "slug": "paramount",
+          "label": "Paramount+",
+          "tier": 3
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "other:hulu-live-tv",
+          "label": "Hulu + Live TV",
+          "tier": 4
+        },
+        {
+          "slug": "vix",
+          "label": "ViX",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "CBS Sports Network, Paramount+, Fubo, DirecTV Stream, Hulu + Live TV, ViX"
+    },
+    {
+      "id": "uefa-ucl-202612091500-arsenal-vs-real-madrid",
+      "competition": "uefa-ucl",
+      "home": "Arsenal",
+      "away": "Real Madrid",
+      "home_slug": "arsenal",
+      "away_slug": "real-madrid",
+      "kickoff_utc": "2026-12-09T20:00:00.000Z",
+      "kickoff_et": "2026-12-09T15:00",
+      "channels": [
+        {
+          "slug": "paramount",
+          "label": "Paramount+",
+          "tier": 3
+        },
+        {
+          "slug": "other:dazn",
+          "label": "DAZN",
+          "tier": 4
+        }
+      ],
+      "channels_raw": "Paramount+, DAZN"
+    },
+    {
       "id": "uefa-ucl-202612091500-borussia-dortmund-vs-inter-milan",
       "competition": "uefa-ucl",
       "home": "Borussia Dortmund",
@@ -2713,58 +2484,12 @@
       "channels_raw": "Paramount+, ViX"
     },
     {
-      "id": "uefa-ucl-202612091500-vfb-stuttgart-vs-lille",
-      "competition": "uefa-ucl",
-      "home": "VfB Stuttgart",
-      "away": "Lille",
-      "home_slug": "vfb-stuttgart",
-      "away_slug": "lille",
-      "kickoff_utc": "2026-12-09T20:00:00.000Z",
-      "kickoff_et": "2026-12-09T15:00",
-      "channels": [
-        {
-          "slug": "paramount",
-          "label": "Paramount+",
-          "tier": 3
-        },
-        {
-          "slug": "vix",
-          "label": "ViX",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "Paramount+, ViX"
-    },
-    {
       "id": "uefa-ucl-202612091500-liverpool-vs-porto",
       "competition": "uefa-ucl",
       "home": "Liverpool",
       "away": "Porto",
       "home_slug": "liverpool",
       "away_slug": "porto",
-      "kickoff_utc": "2026-12-09T20:00:00.000Z",
-      "kickoff_et": "2026-12-09T15:00",
-      "channels": [
-        {
-          "slug": "paramount",
-          "label": "Paramount+",
-          "tier": 3
-        },
-        {
-          "slug": "vix",
-          "label": "ViX",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "Paramount+, ViX"
-    },
-    {
-      "id": "uefa-ucl-202612091500-lens-vs-fk-bod-glimt",
-      "competition": "uefa-ucl",
-      "home": "Lens",
-      "away": "FK Bodø/Glimt",
-      "home_slug": "lens",
-      "away_slug": "fk-bod-glimt",
       "kickoff_utc": "2026-12-09T20:00:00.000Z",
       "kickoff_et": "2026-12-09T15:00",
       "channels": [
@@ -2805,12 +2530,12 @@
       "channels_raw": "Paramount+, DAZN"
     },
     {
-      "id": "uefa-ucl-202612091500-arsenal-vs-real-madrid",
+      "id": "uefa-ucl-202612091500-vfb-stuttgart-vs-lille",
       "competition": "uefa-ucl",
-      "home": "Arsenal",
-      "away": "Real Madrid",
-      "home_slug": "arsenal",
-      "away_slug": "real-madrid",
+      "home": "VfB Stuttgart",
+      "away": "Lille",
+      "home_slug": "vfb-stuttgart",
+      "away_slug": "lille",
       "kickoff_utc": "2026-12-09T20:00:00.000Z",
       "kickoff_et": "2026-12-09T15:00",
       "channels": [
@@ -2820,12 +2545,12 @@
           "tier": 3
         },
         {
-          "slug": "other:dazn",
-          "label": "DAZN",
-          "tier": 4
+          "slug": "vix",
+          "label": "ViX",
+          "tier": 3
         }
       ],
-      "channels_raw": "Paramount+, DAZN"
+      "channels_raw": "Paramount+, ViX"
     },
     {
       "id": "uefa-uecl-202612101030-kairat-vs-universitatea-craiova",
@@ -2836,52 +2561,6 @@
       "away_slug": "universitatea-craiova",
       "kickoff_utc": "2026-12-10T15:30:00.000Z",
       "kickoff_et": "2026-12-10T10:30",
-      "channels": [
-        {
-          "slug": "paramount",
-          "label": "Paramount+",
-          "tier": 3
-        },
-        {
-          "slug": "vix",
-          "label": "ViX",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "Paramount+, ViX"
-    },
-    {
-      "id": "uefa-uel-202612101245-anderlecht-vs-tsg-hoffenheim",
-      "competition": "uefa-uel",
-      "home": "Anderlecht",
-      "away": "TSG Hoffenheim",
-      "home_slug": "anderlecht",
-      "away_slug": "tsg-hoffenheim",
-      "kickoff_utc": "2026-12-10T17:45:00.000Z",
-      "kickoff_et": "2026-12-10T12:45",
-      "channels": [
-        {
-          "slug": "paramount",
-          "label": "Paramount+",
-          "tier": 3
-        },
-        {
-          "slug": "vix",
-          "label": "ViX",
-          "tier": 3
-        }
-      ],
-      "channels_raw": "Paramount+, ViX"
-    },
-    {
-      "id": "uefa-uel-202612101245-fc-ararat-armenia-vs-nec-nijmegen",
-      "competition": "uefa-uel",
-      "home": "FC Ararat-Armenia",
-      "away": "NEC Nijmegen",
-      "home_slug": "fc-ararat-armenia",
-      "away_slug": "nec-nijmegen",
-      "kickoff_utc": "2026-12-10T17:45:00.000Z",
-      "kickoff_et": "2026-12-10T12:45",
       "channels": [
         {
           "slug": "paramount",
@@ -2989,12 +2668,12 @@
       "channels_raw": "Paramount+, ViX"
     },
     {
-      "id": "uefa-uel-202612101245-marseille-vs-celta-vigo",
+      "id": "uefa-uel-202612101245-fc-ararat-armenia-vs-nec-nijmegen",
       "competition": "uefa-uel",
-      "home": "Marseille",
-      "away": "Celta Vigo",
-      "home_slug": "marseille",
-      "away_slug": "celta-vigo",
+      "home": "FC Ararat-Armenia",
+      "away": "NEC Nijmegen",
+      "home_slug": "fc-ararat-armenia",
+      "away_slug": "nec-nijmegen",
       "kickoff_utc": "2026-12-10T17:45:00.000Z",
       "kickoff_et": "2026-12-10T12:45",
       "channels": [
@@ -3041,6 +2720,77 @@
       "away": "Celtic",
       "home_slug": "stade-rennais",
       "away_slug": "celtic",
+      "kickoff_utc": "2026-12-10T17:45:00.000Z",
+      "kickoff_et": "2026-12-10T12:45",
+      "channels": [
+        {
+          "slug": "paramount",
+          "label": "Paramount+",
+          "tier": 3
+        },
+        {
+          "slug": "vix",
+          "label": "ViX",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "Paramount+, ViX"
+    },
+    {
+      "id": "uefa-uel-202612101245-marseille-vs-celta-vigo",
+      "competition": "uefa-uel",
+      "home": "Marseille",
+      "away": "Celta Vigo",
+      "home_slug": "marseille",
+      "away_slug": "celta-vigo",
+      "kickoff_utc": "2026-12-10T17:45:00.000Z",
+      "kickoff_et": "2026-12-10T12:45",
+      "channels": [
+        {
+          "slug": "cbssn",
+          "label": "CBS Sports Net",
+          "tier": 2
+        },
+        {
+          "slug": "tudn",
+          "label": "TUDN",
+          "tier": 2
+        },
+        {
+          "slug": "paramount",
+          "label": "Paramount+",
+          "tier": 3
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "other:hulu-live-tv",
+          "label": "Hulu + Live TV",
+          "tier": 4
+        },
+        {
+          "slug": "vix",
+          "label": "ViX",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "CBS Sports Network, TUDN, Paramount+, Fubo, DirecTV Stream, Hulu + Live TV, ViX"
+    },
+    {
+      "id": "uefa-uel-202612101245-anderlecht-vs-tsg-hoffenheim",
+      "competition": "uefa-uel",
+      "home": "Anderlecht",
+      "away": "TSG Hoffenheim",
+      "home_slug": "anderlecht",
+      "away_slug": "tsg-hoffenheim",
       "kickoff_utc": "2026-12-10T17:45:00.000Z",
       "kickoff_et": "2026-12-10T12:45",
       "channels": [
@@ -3265,6 +3015,49 @@
       "channels_raw": "Paramount+, ViX"
     },
     {
+      "id": "uefa-uel-202612101500-lyon-vs-union-sg",
+      "competition": "uefa-uel",
+      "home": "Lyon",
+      "away": "Union SG",
+      "home_slug": "lyon",
+      "away_slug": "union-sg",
+      "kickoff_utc": "2026-12-10T20:00:00.000Z",
+      "kickoff_et": "2026-12-10T15:00",
+      "channels": [
+        {
+          "slug": "cbssn",
+          "label": "CBS Sports Net",
+          "tier": 2
+        },
+        {
+          "slug": "paramount",
+          "label": "Paramount+",
+          "tier": 3
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "other:hulu-live-tv",
+          "label": "Hulu + Live TV",
+          "tier": 4
+        },
+        {
+          "slug": "other:dazn",
+          "label": "DAZN",
+          "tier": 4
+        }
+      ],
+      "channels_raw": "CBS Sports Network, Paramount+, Fubo, DirecTV Stream, Hulu + Live TV, DAZN"
+    },
+    {
       "id": "uefa-uel-202612101500-ac-milan-vs-sunderland",
       "competition": "uefa-uel",
       "home": "AC Milan",
@@ -3280,12 +3073,32 @@
           "tier": 3
         },
         {
+          "slug": "other:unim-s",
+          "label": "UniMás",
+          "tier": 4
+        },
+        {
+          "slug": "tudn",
+          "label": "TUDN",
+          "tier": 2
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "other:hulu-live-tv",
+          "label": "Hulu + Live TV",
+          "tier": 4
+        },
+        {
           "slug": "vix",
           "label": "ViX",
           "tier": 3
         }
       ],
-      "channels_raw": "Paramount+, ViX"
+      "channels_raw": "Paramount+, UniMás, TUDN, DirecTV Stream, Hulu + Live TV, ViX"
     },
     {
       "id": "uefa-uel-202612101500-bayer-leverkusen-vs-besiktas",
@@ -3378,29 +3191,6 @@
         }
       ],
       "channels_raw": "Paramount+, ViX"
-    },
-    {
-      "id": "uefa-uel-202612101500-lyon-vs-union-sg",
-      "competition": "uefa-uel",
-      "home": "Lyon",
-      "away": "Union SG",
-      "home_slug": "lyon",
-      "away_slug": "union-sg",
-      "kickoff_utc": "2026-12-10T20:00:00.000Z",
-      "kickoff_et": "2026-12-10T15:00",
-      "channels": [
-        {
-          "slug": "paramount",
-          "label": "Paramount+",
-          "tier": 3
-        },
-        {
-          "slug": "other:dazn",
-          "label": "DAZN",
-          "tier": 4
-        }
-      ],
-      "channels_raw": "Paramount+, DAZN"
     },
     {
       "id": "uefa-uel-202612101500-rb-salzburg-vs-sparta-prague",
@@ -3656,6 +3446,44 @@
       "channels_raw": "Paramount+, ViX"
     },
     {
+      "id": "ger-bundesliga-202612111430-hamburger-sv-vs-schalke-04",
+      "competition": "ger-bundesliga",
+      "home": "Hamburger SV",
+      "away": "Schalke 04",
+      "home_slug": "hamburger-sv",
+      "away_slug": "schalke-04",
+      "kickoff_utc": "2026-12-11T19:30:00.000Z",
+      "kickoff_et": "2026-12-11T14:30",
+      "channels": [
+        {
+          "slug": "usa",
+          "label": "USA Network",
+          "tier": 2
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "other:sling-blue",
+          "label": "Sling Blue",
+          "tier": 4
+        },
+        {
+          "slug": "other:hulu-live-tv",
+          "label": "Hulu + Live TV",
+          "tier": 4
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "USA Network, DirecTV Stream, Sling Blue, Hulu + Live TV, Peacock Premium"
+    },
+    {
       "id": "ita-seriea-202612111445-udinese-vs-frosinone-calcio",
       "competition": "ita-seriea",
       "home": "Udinese",
@@ -3677,6 +3505,39 @@
         }
       ],
       "channels_raw": "Paramount+, Peacock Premium"
+    },
+    {
+      "id": "esp-laliga-202612111500-elche-vs-sevilla-fc",
+      "competition": "esp-laliga",
+      "home": "Elche",
+      "away": "Sevilla FC",
+      "home_slug": "elche",
+      "away_slug": "sevilla-fc",
+      "kickoff_utc": "2026-12-11T20:00:00.000Z",
+      "kickoff_et": "2026-12-11T15:00",
+      "channels": [
+        {
+          "slug": "espn-plus",
+          "label": "ESPN+",
+          "tier": 3
+        },
+        {
+          "slug": "espn-dep",
+          "label": "ESPN Deportes",
+          "tier": 2
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
     },
     {
       "id": "eng-champ-202612111500-bolton-wanderers-vs-wrexham-afc",
@@ -3733,6 +3594,39 @@
       "channels_raw": "Paramount+"
     },
     {
+      "id": "esp-laliga-202612120800-levante-vs-alaves",
+      "competition": "esp-laliga",
+      "home": "Levante",
+      "away": "Alavés",
+      "home_slug": "levante",
+      "away_slug": "alaves",
+      "kickoff_utc": "2026-12-12T13:00:00.000Z",
+      "kickoff_et": "2026-12-12T08:00",
+      "channels": [
+        {
+          "slug": "espn-plus",
+          "label": "ESPN+",
+          "tier": 3
+        },
+        {
+          "slug": "espn-dep",
+          "label": "ESPN Deportes",
+          "tier": 2
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
+    },
+    {
       "id": "ita-seriea-202612120900-cagliari-vs-venezia",
       "competition": "ita-seriea",
       "home": "Cagliari",
@@ -3754,6 +3648,98 @@
         }
       ],
       "channels_raw": "Paramount+, Peacock Premium"
+    },
+    {
+      "id": "ger-bundesliga-202612120930-borussia-dortmund-vs-fc-augsburg",
+      "competition": "ger-bundesliga",
+      "home": "Borussia Dortmund",
+      "away": "FC Augsburg",
+      "home_slug": "borussia-dortmund",
+      "away_slug": "fc-augsburg",
+      "kickoff_utc": "2026-12-12T14:30:00.000Z",
+      "kickoff_et": "2026-12-12T09:30",
+      "channels": [
+        {
+          "slug": "other:fandango",
+          "label": "Fandango",
+          "tier": 4
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "Fandango, Peacock Premium"
+    },
+    {
+      "id": "ger-bundesliga-202612120930-fc-koln-vs-rb-leipzig",
+      "competition": "ger-bundesliga",
+      "home": "FC Köln",
+      "away": "RB Leipzig",
+      "home_slug": "fc-koln",
+      "away_slug": "rb-leipzig",
+      "kickoff_utc": "2026-12-12T14:30:00.000Z",
+      "kickoff_et": "2026-12-12T09:30",
+      "channels": [
+        {
+          "slug": "other:fandango",
+          "label": "Fandango",
+          "tier": 4
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "Fandango, Peacock Premium"
+    },
+    {
+      "id": "ger-bundesliga-202612120930-sc-paderborn-vs-sv-elversberg",
+      "competition": "ger-bundesliga",
+      "home": "SC Paderborn",
+      "away": "SV Elversberg",
+      "home_slug": "sc-paderborn",
+      "away_slug": "sv-elversberg",
+      "kickoff_utc": "2026-12-12T14:30:00.000Z",
+      "kickoff_et": "2026-12-12T09:30",
+      "channels": [
+        {
+          "slug": "other:fandango",
+          "label": "Fandango",
+          "tier": 4
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "Fandango, Peacock Premium"
+    },
+    {
+      "id": "ger-bundesliga-202612120930-vfb-stuttgart-vs-fc-union-berlin",
+      "competition": "ger-bundesliga",
+      "home": "VfB Stuttgart",
+      "away": "FC Union Berlin",
+      "home_slug": "vfb-stuttgart",
+      "away_slug": "fc-union-berlin",
+      "kickoff_utc": "2026-12-12T14:30:00.000Z",
+      "kickoff_et": "2026-12-12T09:30",
+      "channels": [
+        {
+          "slug": "other:fandango",
+          "label": "Fandango",
+          "tier": 4
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "Fandango, Peacock Premium"
     },
     {
       "id": "eng-champ-202612121000-wolverhampton-wanderers-vs-millwall",
@@ -3846,6 +3832,39 @@
       "channels_raw": "Paramount+"
     },
     {
+      "id": "esp-laliga-202612121015-villarreal-vs-rayo-vallecano",
+      "competition": "esp-laliga",
+      "home": "Villarreal",
+      "away": "Rayo Vallecano",
+      "home_slug": "villarreal",
+      "away_slug": "rayo-vallecano",
+      "kickoff_utc": "2026-12-12T15:15:00.000Z",
+      "kickoff_et": "2026-12-12T10:15",
+      "channels": [
+        {
+          "slug": "espn-plus",
+          "label": "ESPN+",
+          "tier": 3
+        },
+        {
+          "slug": "espn-dep",
+          "label": "ESPN Deportes",
+          "tier": 2
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
+    },
+    {
       "id": "ita-seriea-202612121200-lecce-vs-sassuolo",
       "competition": "ita-seriea",
       "home": "Lecce",
@@ -3867,6 +3886,62 @@
         }
       ],
       "channels_raw": "Paramount+, Peacock Premium"
+    },
+    {
+      "id": "esp-laliga-202612121230-malaga-cf-vs-barcelona",
+      "competition": "esp-laliga",
+      "home": "Málaga CF",
+      "away": "Barcelona",
+      "home_slug": "malaga-cf",
+      "away_slug": "barcelona",
+      "kickoff_utc": "2026-12-12T17:30:00.000Z",
+      "kickoff_et": "2026-12-12T12:30",
+      "channels": [
+        {
+          "slug": "espn-plus",
+          "label": "ESPN+",
+          "tier": 3
+        },
+        {
+          "slug": "espn-dep",
+          "label": "ESPN Deportes",
+          "tier": 2
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
+    },
+    {
+      "id": "ger-bundesliga-202612121230-borussia-monchengladbach-vs-eintracht-frankfurt",
+      "competition": "ger-bundesliga",
+      "home": "Borussia Mönchengladbach",
+      "away": "Eintracht Frankfurt",
+      "home_slug": "borussia-monchengladbach",
+      "away_slug": "eintracht-frankfurt",
+      "kickoff_utc": "2026-12-12T17:30:00.000Z",
+      "kickoff_et": "2026-12-12T12:30",
+      "channels": [
+        {
+          "slug": "other:fandango",
+          "label": "Fandango",
+          "tier": 4
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "Fandango, Peacock Premium"
     },
     {
       "id": "ita-seriea-202612121445-como-1907-vs-bologna",
@@ -3892,6 +3967,67 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
+      "id": "esp-laliga-202612121500-real-betis-vs-racing-de-santander",
+      "competition": "esp-laliga",
+      "home": "Real Betis",
+      "away": "Racing de Santander",
+      "home_slug": "real-betis",
+      "away_slug": "racing-de-santander",
+      "kickoff_utc": "2026-12-12T20:00:00.000Z",
+      "kickoff_et": "2026-12-12T15:00",
+      "channels": [
+        {
+          "slug": "espn-plus",
+          "label": "ESPN+",
+          "tier": 3
+        },
+        {
+          "slug": "espn-dep",
+          "label": "ESPN Deportes",
+          "tier": 2
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
+    },
+    {
+      "id": "por-primeira-202612121530-gil-vicente-vs-sporting-cp",
+      "competition": "por-primeira",
+      "home": "Gil Vicente",
+      "away": "Sporting CP",
+      "home_slug": "gil-vicente",
+      "away_slug": "sporting-cp",
+      "kickoff_utc": "2026-12-12T20:30:00.000Z",
+      "kickoff_et": "2026-12-12T15:30",
+      "channels": [
+        {
+          "slug": "bein",
+          "label": "beIN Sports",
+          "tier": 2
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        },
+        {
+          "slug": "other:fanatiz",
+          "label": "Fanatiz",
+          "tier": 4
+        }
+      ],
+      "channels_raw": "beIN SPORTS Connect, Fubo, Fanatiz"
+    },
+    {
       "id": "ita-seriea-202612130630-lazio-vs-as-roma",
       "competition": "ita-seriea",
       "home": "Lazio",
@@ -3913,6 +4049,39 @@
         }
       ],
       "channels_raw": "Paramount+, Peacock Premium"
+    },
+    {
+      "id": "esp-laliga-202612130800-atletico-madrid-vs-valencia",
+      "competition": "esp-laliga",
+      "home": "Atlético Madrid",
+      "away": "Valencia",
+      "home_slug": "atletico-madrid",
+      "away_slug": "valencia",
+      "kickoff_utc": "2026-12-13T13:00:00.000Z",
+      "kickoff_et": "2026-12-13T08:00",
+      "channels": [
+        {
+          "slug": "espn-plus",
+          "label": "ESPN+",
+          "tier": 3
+        },
+        {
+          "slug": "espn-dep",
+          "label": "ESPN Deportes",
+          "tier": 2
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
     },
     {
       "id": "ita-seriea-202612130900-inter-milan-vs-torino",
@@ -3956,6 +4125,100 @@
       "channels_raw": "Paramount+"
     },
     {
+      "id": "ger-bundesliga-202612130930-mainz-vs-sc-freiburg",
+      "competition": "ger-bundesliga",
+      "home": "Mainz",
+      "away": "SC Freiburg",
+      "home_slug": "mainz",
+      "away_slug": "sc-freiburg",
+      "kickoff_utc": "2026-12-13T14:30:00.000Z",
+      "kickoff_et": "2026-12-13T09:30",
+      "channels": [
+        {
+          "slug": "other:fandango",
+          "label": "Fandango",
+          "tier": 4
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "Fandango, Peacock Premium"
+    },
+    {
+      "id": "esp-laliga-202612131015-deportivo-la-coruna-vs-athletic-bilbao",
+      "competition": "esp-laliga",
+      "home": "Deportivo La Coruña",
+      "away": "Athletic Bilbao",
+      "home_slug": "deportivo-la-coruna",
+      "away_slug": "athletic-bilbao",
+      "kickoff_utc": "2026-12-13T15:15:00.000Z",
+      "kickoff_et": "2026-12-13T10:15",
+      "channels": [
+        {
+          "slug": "espn-plus",
+          "label": "ESPN+",
+          "tier": 3
+        },
+        {
+          "slug": "espn-dep",
+          "label": "ESPN Deportes",
+          "tier": 2
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
+    },
+    {
+      "id": "ger-bundesliga-202612131130-tsg-hoffenheim-vs-bayern-munich",
+      "competition": "ger-bundesliga",
+      "home": "TSG Hoffenheim",
+      "away": "Bayern Munich",
+      "home_slug": "tsg-hoffenheim",
+      "away_slug": "bayern-munich",
+      "kickoff_utc": "2026-12-13T16:30:00.000Z",
+      "kickoff_et": "2026-12-13T11:30",
+      "channels": [
+        {
+          "slug": "other:fandango",
+          "label": "Fandango",
+          "tier": 4
+        },
+        {
+          "slug": "other:universo",
+          "label": "Universo",
+          "tier": 4
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "Fandango, Universo, DirecTV Stream, Fubo Latino, Peacock Premium"
+    },
+    {
       "id": "ita-seriea-202612131200-parma-vs-fiorentina",
       "competition": "ita-seriea",
       "home": "Parma",
@@ -3979,6 +4242,62 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
+      "id": "esp-laliga-202612131230-real-sociedad-vs-getafe",
+      "competition": "esp-laliga",
+      "home": "Real Sociedad",
+      "away": "Getafe",
+      "home_slug": "real-sociedad",
+      "away_slug": "getafe",
+      "kickoff_utc": "2026-12-13T17:30:00.000Z",
+      "kickoff_et": "2026-12-13T12:30",
+      "channels": [
+        {
+          "slug": "espn-plus",
+          "label": "ESPN+",
+          "tier": 3
+        },
+        {
+          "slug": "espn-dep",
+          "label": "ESPN Deportes",
+          "tier": 2
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
+    },
+    {
+      "id": "ger-bundesliga-202612131330-werder-bremen-vs-bayer-leverkusen",
+      "competition": "ger-bundesliga",
+      "home": "Werder Bremen",
+      "away": "Bayer Leverkusen",
+      "home_slug": "werder-bremen",
+      "away_slug": "bayer-leverkusen",
+      "kickoff_utc": "2026-12-13T18:30:00.000Z",
+      "kickoff_et": "2026-12-13T13:30",
+      "channels": [
+        {
+          "slug": "other:fandango",
+          "label": "Fandango",
+          "tier": 4
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "Fandango, Peacock Premium"
+    },
+    {
       "id": "ita-seriea-202612131445-napoli-vs-ac-milan",
       "competition": "ita-seriea",
       "home": "Napoli",
@@ -4000,6 +4319,67 @@
         }
       ],
       "channels_raw": "Paramount+, Peacock Premium"
+    },
+    {
+      "id": "esp-laliga-202612131500-real-madrid-vs-osasuna",
+      "competition": "esp-laliga",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "home_slug": "real-madrid",
+      "away_slug": "osasuna",
+      "kickoff_utc": "2026-12-13T20:00:00.000Z",
+      "kickoff_et": "2026-12-13T15:00",
+      "channels": [
+        {
+          "slug": "espn-plus",
+          "label": "ESPN+",
+          "tier": 3
+        },
+        {
+          "slug": "espn-dep",
+          "label": "ESPN Deportes",
+          "tier": 2
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
+    },
+    {
+      "id": "por-primeira-202612131530-porto-vs-estrela-da-amadora",
+      "competition": "por-primeira",
+      "home": "Porto",
+      "away": "Estrela da Amadora",
+      "home_slug": "porto",
+      "away_slug": "estrela-da-amadora",
+      "kickoff_utc": "2026-12-13T20:30:00.000Z",
+      "kickoff_et": "2026-12-13T15:30",
+      "channels": [
+        {
+          "slug": "bein",
+          "label": "beIN Sports",
+          "tier": 2
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        },
+        {
+          "slug": "other:fanatiz",
+          "label": "Fanatiz",
+          "tier": 4
+        }
+      ],
+      "channels_raw": "beIN SPORTS Connect, Fubo, Fanatiz"
     },
     {
       "id": "ita-seriea-202612141230-atalanta-vs-genoa",
@@ -4046,6 +4426,67 @@
         }
       ],
       "channels_raw": "Paramount+, Peacock Premium"
+    },
+    {
+      "id": "esp-laliga-202612141500-espanyol-vs-celta-vigo",
+      "competition": "esp-laliga",
+      "home": "Espanyol",
+      "away": "Celta Vigo",
+      "home_slug": "espanyol",
+      "away_slug": "celta-vigo",
+      "kickoff_utc": "2026-12-14T20:00:00.000Z",
+      "kickoff_et": "2026-12-14T15:00",
+      "channels": [
+        {
+          "slug": "espn-plus",
+          "label": "ESPN+",
+          "tier": 3
+        },
+        {
+          "slug": "espn-dep",
+          "label": "ESPN Deportes",
+          "tier": 2
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
+    },
+    {
+      "id": "por-primeira-202612141515-benfica-vs-braga",
+      "competition": "por-primeira",
+      "home": "Benfica",
+      "away": "Braga",
+      "home_slug": "benfica",
+      "away_slug": "braga",
+      "kickoff_utc": "2026-12-14T20:15:00.000Z",
+      "kickoff_et": "2026-12-14T15:15",
+      "channels": [
+        {
+          "slug": "bein",
+          "label": "beIN Sports",
+          "tier": 2
+        },
+        {
+          "slug": "fubo",
+          "label": "Fubo",
+          "tier": 3
+        },
+        {
+          "slug": "other:fanatiz",
+          "label": "Fanatiz",
+          "tier": 4
+        }
+      ],
+      "channels_raw": "beIN SPORTS, beIN SPORTS en Español, beIN SPORTS Connect, Fubo, Fanatiz"
     },
     {
       "id": "uefa-uecl-202612171500-universitatea-craiova-vs-fc-copenhagen",
@@ -4744,12 +5185,12 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202612200900-torino-vs-cagliari",
+      "id": "ita-seriea-202612200900-venezia-vs-monza",
       "competition": "ita-seriea",
-      "home": "Torino",
-      "away": "Cagliari",
-      "home_slug": "torino",
-      "away_slug": "cagliari",
+      "home": "Venezia",
+      "away": "Monza",
+      "home_slug": "venezia",
+      "away_slug": "monza",
       "kickoff_utc": "2026-12-20T14:00:00.000Z",
       "kickoff_et": "2026-12-20T09:00",
       "channels": [
@@ -4767,12 +5208,12 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202612200900-venezia-vs-monza",
+      "id": "ita-seriea-202612200900-torino-vs-cagliari",
       "competition": "ita-seriea",
-      "home": "Venezia",
-      "away": "Monza",
-      "home_slug": "venezia",
-      "away_slug": "monza",
+      "home": "Torino",
+      "away": "Cagliari",
+      "home_slug": "torino",
+      "away_slug": "cagliari",
       "kickoff_utc": "2026-12-20T14:00:00.000Z",
       "kickoff_et": "2026-12-20T09:00",
       "channels": [
@@ -5053,8 +5494,8 @@
     }
   ],
   "teams_meta": {
-    "resolved_count": 99,
-    "missing_count": 98
+    "resolved_count": 96,
+    "missing_count": 99
   },
   "comps_meta": {
     "resolved_count": 23,

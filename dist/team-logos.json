@@ -216,7 +216,7 @@
     "name": "AZ Alkmaar",
     "title": "AZ Alkmaar",
     "missing": true,
-    "last_tried": "2026-11-03T18:11:57.387Z",
+    "last_tried": "2026-12-04T07:17:56.843Z",
     "error": "Request failed with status code 400"
   },
   "barcelona": {
@@ -265,7 +265,7 @@
     "name": "Beşiktaş",
     "title": "Beşiktaş J.K.",
     "missing": true,
-    "last_tried": "2026-11-03T18:12:07.120Z",
+    "last_tried": "2026-12-04T07:18:08.441Z",
     "error": "Request failed with status code 400"
   },
   "birmingham-city": {
@@ -510,7 +510,7 @@
     "name": "Club Brugge",
     "title": "Club Brugge KV",
     "missing": true,
-    "last_tried": "2026-11-03T18:11:45.935Z",
+    "last_tried": "2026-12-04T07:17:46.181Z",
     "error": "Request failed with status code 400"
   },
   "club-nacional-de-football": {
@@ -702,7 +702,7 @@
     "name": "Estrela da Amadora",
     "title": "C.F. Estrela da Amadora",
     "missing": true,
-    "last_tried": "2026-10-31T15:56:24.394Z",
+    "last_tried": "2026-12-04T07:18:17.103Z",
     "error": "Request failed with status code 400"
   },
   "estudiantes-de-la-plata": {
@@ -730,7 +730,7 @@
     "name": "FC Ararat-Armenia",
     "title": "FC Ararat-Armenia",
     "missing": true,
-    "last_tried": "2026-11-03T18:11:56.546Z",
+    "last_tried": "2026-12-04T07:17:59.252Z",
     "error": "Request failed with status code 400"
   },
   "fc-augsburg": {
@@ -856,7 +856,7 @@
     "name": "Feyenoord Rotterdam",
     "title": "Feyenoord",
     "missing": true,
-    "last_tried": "2026-11-03T18:11:38.559Z",
+    "last_tried": "2026-12-04T07:17:44.597Z",
     "error": "Request failed with status code 400"
   },
   "fiorentina": {
@@ -919,7 +919,7 @@
     "name": "Galatasaray",
     "title": "Galatasaray S.K.",
     "missing": true,
-    "last_tried": "2026-11-03T18:11:33.541Z",
+    "last_tried": "2026-12-04T07:17:46.973Z",
     "error": "Request failed with status code 400"
   },
   "genoa": {
@@ -1120,7 +1120,7 @@
     "name": "Jagiellonia Białystok",
     "title": "Jagiellonia Białystok",
     "missing": true,
-    "last_tried": "2026-11-03T18:11:47.619Z",
+    "last_tried": "2026-12-04T07:17:58.460Z",
     "error": "Request failed with status code 400"
   },
   "junior": {
@@ -1218,7 +1218,7 @@
     "name": "Lech Poznań",
     "title": "Lech Poznań",
     "missing": true,
-    "last_tried": "2026-11-03T18:12:03.359Z",
+    "last_tried": "2026-12-04T07:18:10.303Z",
     "error": "Request failed with status code 400"
   },
   "leeds-united": {
@@ -1232,7 +1232,7 @@
     "name": "Lens",
     "title": "Leeds Rhinos",
     "missing": true,
-    "last_tried": "2026-11-03T18:11:44.149Z",
+    "last_tried": "2026-12-04T07:17:51.262Z",
     "error": "Request failed with status code 400"
   },
   "leon": {
@@ -1260,14 +1260,14 @@
     "name": "Lille",
     "title": "Lille OSC",
     "missing": true,
-    "last_tried": "2026-11-03T18:11:37.718Z",
+    "last_tried": "2026-12-04T07:17:56.015Z",
     "error": "Request failed with status code 400"
   },
   "lillestr-m": {
     "name": "Lillestrøm",
     "title": "Lillestrøm SK",
     "missing": true,
-    "last_tried": "2026-11-03T18:11:54.765Z",
+    "last_tried": "2026-12-04T07:18:14.728Z",
     "error": "Request failed with status code 400"
   },
   "lincoln-city": {
@@ -1351,7 +1351,7 @@
     "name": "Marseille",
     "title": "Olympique de Marseille",
     "missing": true,
-    "last_tried": "2026-11-03T18:12:02.569Z",
+    "last_tried": "2026-12-04T07:18:04.067Z",
     "error": "Request failed with status code 400"
   },
   "middlesbrough": {
@@ -1510,7 +1510,7 @@
     "name": "OFI Crete",
     "title": "OFI Crete F.C.",
     "missing": true,
-    "last_tried": "2026-11-03T18:12:07.962Z",
+    "last_tried": "2026-12-04T07:18:09.508Z",
     "error": "Request failed with status code 400"
   },
   "olympiacos": {
@@ -1692,7 +1692,7 @@
     "name": "PSV Eindhoven",
     "title": "PSV Eindhoven",
     "missing": true,
-    "last_tried": "2026-11-03T18:11:44.990Z",
+    "last_tried": "2026-12-04T07:17:52.057Z",
     "error": "Request failed with status code 400"
   },
   "puebla": {
@@ -1769,7 +1769,7 @@
     "name": "RB Salzburg",
     "title": "FC Red Bull Salzburg",
     "missing": true,
-    "last_tried": "2026-11-03T18:11:48.459Z",
+    "last_tried": "2026-12-04T07:18:15.515Z",
     "error": "Request failed with status code 400"
   },
   "real-betis": {
@@ -1926,7 +1926,7 @@
     "name": "SCU Torreense",
     "title": "S.C.U. Torreense",
     "missing": true,
-    "last_tried": "2026-11-03T18:11:55.756Z",
+    "last_tried": "2026-12-04T07:18:16.309Z",
     "error": "Request failed with status code 400"
   },
   "seattle-sounders-fc": {
@@ -1980,14 +1980,14 @@
     "name": "SK Sturm Graz",
     "title": "SK Sturm Graz",
     "missing": true,
-    "last_tried": "2026-11-03T18:12:08.805Z",
+    "last_tried": "2026-12-04T07:17:57.668Z",
     "error": "Request failed with status code 400"
   },
   "slavia-prague": {
     "name": "Slavia Prague",
     "title": "SK Slavia Prague",
     "missing": true,
-    "last_tried": "2026-11-03T18:11:46.777Z",
+    "last_tried": "2026-12-04T07:17:45.386Z",
     "error": "Request failed with status code 400"
   },
   "slovan-bratislava": {
@@ -2041,7 +2041,7 @@
     "name": "Stade Rennais",
     "title": "Stade Rennais FC",
     "missing": true,
-    "last_tried": "2026-11-03T18:11:39.647Z",
+    "last_tried": "2026-12-04T07:18:00.046Z",
     "error": "Request failed with status code 400"
   },
   "stoke-city": {
@@ -2158,7 +2158,7 @@
     "name": "Union SG",
     "title": "Royale Union Saint-Gilloise",
     "missing": true,
-    "last_tried": "2026-11-03T18:12:04.201Z",
+    "last_tried": "2026-12-04T07:18:05.366Z",
     "error": "Request failed with status code 400"
   },
   "universidad-catolica-del-ecuador": {
