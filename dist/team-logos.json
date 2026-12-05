@@ -92,7 +92,7 @@
     "name": "Anderlecht",
     "title": "RSC Anderlecht",
     "missing": true,
-    "last_tried": "2026-11-05T18:26:11.408Z",
+    "last_tried": "2026-12-05T19:01:25.829Z",
     "error": "Request failed with status code 400"
   },
   "arouca": {
@@ -849,7 +849,7 @@
     "name": "Ferencvaros",
     "title": "Ferencvárosi TC",
     "missing": true,
-    "last_tried": "2026-11-05T18:26:10.611Z",
+    "last_tried": "2026-12-05T19:01:30.227Z",
     "error": "Request failed with status code 400"
   },
   "feyenoord-rotterdam": {
