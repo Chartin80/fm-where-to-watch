@@ -696,7 +696,7 @@
   "estoril": {
     "name": "Estoril",
     "missing": true,
-    "last_tried": "2026-10-23T15:34:58.343Z"
+    "last_tried": "2026-12-12T03:54:41.287Z"
   },
   "estrela-da-amadora": {
     "name": "Estrela da Amadora",
@@ -1825,7 +1825,7 @@
     "name": "Rio Ave",
     "title": "Rio Ave F.C.",
     "missing": true,
-    "last_tried": "2026-08-07T11:40:13.220Z",
+    "last_tried": "2026-12-12T03:54:37.135Z",
     "error": "Request failed with status code 400"
   },
   "river-plate": {
