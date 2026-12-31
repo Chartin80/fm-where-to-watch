@@ -566,7 +566,7 @@
     "name": "Coventry City",
     "title": "Coventry City F.C.",
     "missing": true,
-    "last_tried": "2026-11-29T18:58:12.871Z",
+    "last_tried": "2026-12-31T18:21:23.063Z",
     "error": "Request failed with status code 400"
   },
   "cremonese": {
@@ -1113,7 +1113,7 @@
     "name": "Ipswich Town",
     "title": "Ipswich Town F.C.",
     "missing": true,
-    "last_tried": "2026-11-29T18:58:13.638Z",
+    "last_tried": "2026-12-31T18:21:22.208Z",
     "error": "Request failed with status code 400"
   },
   "jagiellonia-bia-ystok": {
@@ -1871,7 +1871,7 @@
   "santa-clara": {
     "name": "Santa Clara",
     "missing": true,
-    "last_tried": "2026-11-29T18:58:24.712Z"
+    "last_tried": "2026-12-31T18:21:27.577Z"
   },
   "santos": {
     "name": "Santos",
@@ -2261,7 +2261,7 @@
     "name": "Watford",
     "title": "Watford F.C.",
     "missing": true,
-    "last_tried": "2026-11-29T18:58:25.477Z",
+    "last_tried": "2026-12-31T18:21:28.420Z",
     "error": "Request failed with status code 400"
   },
   "werder-bremen": {
