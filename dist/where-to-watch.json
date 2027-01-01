@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:21:28.424Z",
+  "generated_at": "2027-01-01T18:41:07.230Z",
   "source": "worldsoccertalk.com",
   "partial": false,
   "errors": [],
@@ -145,14 +145,14 @@
   ],
   "matches": [
     {
-      "id": "eng-champ-202601010730-millwall-vs-wolverhampton-wanderers",
+      "id": "eng-champ-202701010730-millwall-vs-wolverhampton-wanderers",
       "competition": "eng-champ",
       "home": "Millwall",
       "away": "Wolverhampton Wanderers",
       "home_slug": "millwall",
       "away_slug": "wolverhampton-wanderers",
-      "kickoff_utc": "2026-01-01T12:30:00.000Z",
-      "kickoff_et": "2026-01-01T07:30",
+      "kickoff_utc": "2027-01-01T12:30:00.000Z",
+      "kickoff_et": "2027-01-01T07:30",
       "channels": [
         {
           "slug": "cbssn",
@@ -178,14 +178,14 @@
       "channels_raw": "CBS Sports Network, Paramount+, DirecTV Stream, Hulu + Live TV"
     },
     {
-      "id": "eng-champ-202601011000-middlesbrough-vs-preston-north-end",
+      "id": "eng-champ-202701011000-middlesbrough-vs-preston-north-end",
       "competition": "eng-champ",
       "home": "Middlesbrough",
       "away": "Preston North End",
       "home_slug": "middlesbrough",
       "away_slug": "preston-north-end",
-      "kickoff_utc": "2026-01-01T15:00:00.000Z",
-      "kickoff_et": "2026-01-01T10:00",
+      "kickoff_utc": "2027-01-01T15:00:00.000Z",
+      "kickoff_et": "2027-01-01T10:00",
       "channels": [
         {
           "slug": "paramount",
@@ -196,14 +196,14 @@
       "channels_raw": "Paramount+"
     },
     {
-      "id": "eng-champ-202601011000-birmingham-city-vs-portsmouth",
+      "id": "eng-champ-202701011000-birmingham-city-vs-portsmouth",
       "competition": "eng-champ",
       "home": "Birmingham City",
       "away": "Portsmouth",
       "home_slug": "birmingham-city",
       "away_slug": "portsmouth",
-      "kickoff_utc": "2026-01-01T15:00:00.000Z",
-      "kickoff_et": "2026-01-01T10:00",
+      "kickoff_utc": "2027-01-01T15:00:00.000Z",
+      "kickoff_et": "2027-01-01T10:00",
       "channels": [
         {
           "slug": "paramount",
@@ -214,14 +214,14 @@
       "channels_raw": "Paramount+"
     },
     {
-      "id": "eng-champ-202601011000-west-bromwich-albion-vs-stoke-city",
+      "id": "eng-champ-202701011000-west-bromwich-albion-vs-stoke-city",
       "competition": "eng-champ",
       "home": "West Bromwich Albion",
       "away": "Stoke City",
       "home_slug": "west-bromwich-albion",
       "away_slug": "stoke-city",
-      "kickoff_utc": "2026-01-01T15:00:00.000Z",
-      "kickoff_et": "2026-01-01T10:00",
+      "kickoff_utc": "2027-01-01T15:00:00.000Z",
+      "kickoff_et": "2027-01-01T10:00",
       "channels": [
         {
           "slug": "paramount",
@@ -232,14 +232,14 @@
       "channels_raw": "Paramount+"
     },
     {
-      "id": "eng-champ-202601011000-wrexham-afc-vs-bolton-wanderers",
+      "id": "eng-champ-202701011000-wrexham-afc-vs-bolton-wanderers",
       "competition": "eng-champ",
       "home": "Wrexham AFC",
       "away": "Bolton Wanderers",
       "home_slug": "wrexham-afc",
       "away_slug": "bolton-wanderers",
-      "kickoff_utc": "2026-01-01T15:00:00.000Z",
-      "kickoff_et": "2026-01-01T10:00",
+      "kickoff_utc": "2027-01-01T15:00:00.000Z",
+      "kickoff_et": "2027-01-01T10:00",
       "channels": [
         {
           "slug": "paramount",
@@ -250,14 +250,14 @@
       "channels_raw": "Paramount+"
     },
     {
-      "id": "eng-champ-202601011000-bristol-city-vs-west-ham-united",
+      "id": "eng-champ-202701011000-bristol-city-vs-west-ham-united",
       "competition": "eng-champ",
       "home": "Bristol City",
       "away": "West Ham United",
       "home_slug": "bristol-city",
       "away_slug": "west-ham-united",
-      "kickoff_utc": "2026-01-01T15:00:00.000Z",
-      "kickoff_et": "2026-01-01T10:00",
+      "kickoff_utc": "2027-01-01T15:00:00.000Z",
+      "kickoff_et": "2027-01-01T10:00",
       "channels": [
         {
           "slug": "cbssn",
@@ -283,14 +283,14 @@
       "channels_raw": "CBS Sports Network, Paramount+, DirecTV Stream, Hulu + Live TV"
     },
     {
-      "id": "eng-champ-202601011230-burnley-vs-sheffield-united",
+      "id": "eng-champ-202701011230-burnley-vs-sheffield-united",
       "competition": "eng-champ",
       "home": "Burnley",
       "away": "Sheffield United",
       "home_slug": "burnley",
       "away_slug": "sheffield-united",
-      "kickoff_utc": "2026-01-01T17:30:00.000Z",
-      "kickoff_et": "2026-01-01T12:30",
+      "kickoff_utc": "2027-01-01T17:30:00.000Z",
+      "kickoff_et": "2027-01-01T12:30",
       "channels": [
         {
           "slug": "cbs",
@@ -311,14 +311,14 @@
       "channels_raw": "CBS Sports Golazo Network, Paramount+, Amazon Prime Video"
     },
     {
-      "id": "eng-premier-202601011500-leeds-united-vs-everton",
+      "id": "eng-premier-202701011500-leeds-united-vs-everton",
       "competition": "eng-premier",
       "home": "Leeds United",
       "away": "Everton",
       "home_slug": "leeds-united",
       "away_slug": "everton",
-      "kickoff_utc": "2026-01-01T20:00:00.000Z",
-      "kickoff_et": "2026-01-01T15:00",
+      "kickoff_utc": "2027-01-01T20:00:00.000Z",
+      "kickoff_et": "2027-01-01T15:00",
       "channels": [
         {
           "slug": "usa",
@@ -349,14 +349,14 @@
       "channels_raw": "USA Network, Universo, DirecTV Stream, Sling Blue, Hulu + Live TV"
     },
     {
-      "id": "ita-seriea-202601020630-cagliari-vs-genoa",
+      "id": "ita-seriea-202701020630-cagliari-vs-genoa",
       "competition": "ita-seriea",
       "home": "Cagliari",
       "away": "Genoa",
       "home_slug": "cagliari",
       "away_slug": "genoa",
-      "kickoff_utc": "2026-01-02T11:30:00.000Z",
-      "kickoff_et": "2026-01-02T06:30",
+      "kickoff_utc": "2027-01-02T11:30:00.000Z",
+      "kickoff_et": "2027-01-02T06:30",
       "channels": [
         {
           "slug": "cbs",
@@ -387,14 +387,14 @@
       "channels_raw": "CBS Sports Golazo Network, Universo, Paramount+, Amazon Prime Video, Peacock Premium"
     },
     {
-      "id": "eng-premier-202601020730-brighton-and-hove-albion-vs-manchester-united",
+      "id": "eng-premier-202701020730-brighton-and-hove-albion-vs-manchester-united",
       "competition": "eng-premier",
       "home": "Brighton & Hove Albion",
       "away": "Manchester United",
       "home_slug": "brighton-and-hove-albion",
       "away_slug": "manchester-united",
-      "kickoff_utc": "2026-01-02T12:30:00.000Z",
-      "kickoff_et": "2026-01-02T07:30",
+      "kickoff_utc": "2027-01-02T12:30:00.000Z",
+      "kickoff_et": "2027-01-02T07:30",
       "channels": [
         {
           "slug": "usa",
@@ -425,14 +425,14 @@
       "channels_raw": "USA Network, Telemundo, DirecTV Stream, Sling Blue, Hulu + Live TV"
     },
     {
-      "id": "esp-laliga-202601020800-rayo-vallecano-vs-atletico-madrid",
+      "id": "esp-laliga-202701020800-rayo-vallecano-vs-atletico-madrid",
       "competition": "esp-laliga",
       "home": "Rayo Vallecano",
       "away": "Atlético Madrid",
       "home_slug": "rayo-vallecano",
       "away_slug": "atletico-madrid",
-      "kickoff_utc": "2026-01-02T13:00:00.000Z",
-      "kickoff_et": "2026-01-02T08:00",
+      "kickoff_utc": "2027-01-02T13:00:00.000Z",
+      "kickoff_et": "2027-01-02T08:00",
       "channels": [
         {
           "slug": "espn-plus",
@@ -458,14 +458,14 @@
       "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
     },
     {
-      "id": "ita-seriea-202601020900-torino-vs-venezia",
+      "id": "ita-seriea-202701020900-torino-vs-venezia",
       "competition": "ita-seriea",
       "home": "Torino",
       "away": "Venezia",
       "home_slug": "torino",
       "away_slug": "venezia",
-      "kickoff_utc": "2026-01-02T14:00:00.000Z",
-      "kickoff_et": "2026-01-02T09:00",
+      "kickoff_utc": "2027-01-02T14:00:00.000Z",
+      "kickoff_et": "2027-01-02T09:00",
       "channels": [
         {
           "slug": "paramount",
@@ -481,14 +481,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601020900-fiorentina-vs-lazio",
+      "id": "ita-seriea-202701020900-fiorentina-vs-lazio",
       "competition": "ita-seriea",
       "home": "Fiorentina",
       "away": "Lazio",
       "home_slug": "fiorentina",
       "away_slug": "lazio",
-      "kickoff_utc": "2026-01-02T14:00:00.000Z",
-      "kickoff_et": "2026-01-02T09:00",
+      "kickoff_utc": "2027-01-02T14:00:00.000Z",
+      "kickoff_et": "2027-01-02T09:00",
       "channels": [
         {
           "slug": "cbs",
@@ -519,14 +519,14 @@
       "channels_raw": "CBS Sports Golazo Network, Universo, Paramount+, Amazon Prime Video, Peacock Premium"
     },
     {
-      "id": "eng-premier-202601021000-sunderland-vs-hull-city",
+      "id": "eng-premier-202701021000-sunderland-vs-hull-city",
       "competition": "eng-premier",
       "home": "Sunderland",
       "away": "Hull City",
       "home_slug": "sunderland",
       "away_slug": "hull-city",
-      "kickoff_utc": "2026-01-02T15:00:00.000Z",
-      "kickoff_et": "2026-01-02T10:00",
+      "kickoff_utc": "2027-01-02T15:00:00.000Z",
+      "kickoff_et": "2027-01-02T10:00",
       "channels": [
         {
           "slug": "other:nbcsn",
@@ -542,14 +542,14 @@
       "channels_raw": "NBCSN, Peacock Premium"
     },
     {
-      "id": "eng-premier-202601021000-arsenal-vs-ipswich-town",
+      "id": "eng-premier-202701021000-arsenal-vs-ipswich-town",
       "competition": "eng-premier",
       "home": "Arsenal",
       "away": "Ipswich Town",
       "home_slug": "arsenal",
       "away_slug": "ipswich-town",
-      "kickoff_utc": "2026-01-02T15:00:00.000Z",
-      "kickoff_et": "2026-01-02T10:00",
+      "kickoff_utc": "2027-01-02T15:00:00.000Z",
+      "kickoff_et": "2027-01-02T10:00",
       "channels": [
         {
           "slug": "other:nbcsn",
@@ -565,14 +565,14 @@
       "channels_raw": "NBCSN, Peacock Premium"
     },
     {
-      "id": "eng-premier-202601021000-brentford-vs-crystal-palace",
+      "id": "eng-premier-202701021000-brentford-vs-crystal-palace",
       "competition": "eng-premier",
       "home": "Brentford",
       "away": "Crystal Palace",
       "home_slug": "brentford",
       "away_slug": "crystal-palace",
-      "kickoff_utc": "2026-01-02T15:00:00.000Z",
-      "kickoff_et": "2026-01-02T10:00",
+      "kickoff_utc": "2027-01-02T15:00:00.000Z",
+      "kickoff_et": "2027-01-02T10:00",
       "channels": [
         {
           "slug": "other:nbcsn",
@@ -588,14 +588,14 @@
       "channels_raw": "NBCSN, Peacock Premium"
     },
     {
-      "id": "eng-premier-202601021000-nottingham-forest-vs-fulham",
+      "id": "eng-premier-202701021000-nottingham-forest-vs-fulham",
       "competition": "eng-premier",
       "home": "Nottingham Forest",
       "away": "Fulham",
       "home_slug": "nottingham-forest",
       "away_slug": "fulham",
-      "kickoff_utc": "2026-01-02T15:00:00.000Z",
-      "kickoff_et": "2026-01-02T10:00",
+      "kickoff_utc": "2027-01-02T15:00:00.000Z",
+      "kickoff_et": "2027-01-02T10:00",
       "channels": [
         {
           "slug": "other:nbcsn",
@@ -611,14 +611,14 @@
       "channels_raw": "NBCSN, Peacock Premium"
     },
     {
-      "id": "eng-premier-202601021000-liverpool-vs-coventry-city",
+      "id": "eng-premier-202701021000-liverpool-vs-coventry-city",
       "competition": "eng-premier",
       "home": "Liverpool",
       "away": "Coventry City",
       "home_slug": "liverpool",
       "away_slug": "coventry-city",
-      "kickoff_utc": "2026-01-02T15:00:00.000Z",
-      "kickoff_et": "2026-01-02T10:00",
+      "kickoff_utc": "2027-01-02T15:00:00.000Z",
+      "kickoff_et": "2027-01-02T10:00",
       "channels": [
         {
           "slug": "usa",
@@ -649,14 +649,14 @@
       "channels_raw": "USA Network, Telemundo, DirecTV Stream, Sling Blue, Hulu + Live TV"
     },
     {
-      "id": "esp-laliga-202601021015-levante-vs-valencia",
+      "id": "esp-laliga-202701021015-levante-vs-valencia",
       "competition": "esp-laliga",
       "home": "Levante",
       "away": "Valencia",
       "home_slug": "levante",
       "away_slug": "valencia",
-      "kickoff_utc": "2026-01-02T15:15:00.000Z",
-      "kickoff_et": "2026-01-02T10:15",
+      "kickoff_utc": "2027-01-02T15:15:00.000Z",
+      "kickoff_et": "2027-01-02T10:15",
       "channels": [
         {
           "slug": "espn-plus",
@@ -682,14 +682,14 @@
       "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
     },
     {
-      "id": "ita-seriea-202601021200-as-roma-vs-frosinone-calcio",
+      "id": "ita-seriea-202701021200-as-roma-vs-frosinone-calcio",
       "competition": "ita-seriea",
       "home": "AS Roma",
       "away": "Frosinone Calcio",
       "home_slug": "as-roma",
       "away_slug": "frosinone-calcio",
-      "kickoff_utc": "2026-01-02T17:00:00.000Z",
-      "kickoff_et": "2026-01-02T12:00",
+      "kickoff_utc": "2027-01-02T17:00:00.000Z",
+      "kickoff_et": "2027-01-02T12:00",
       "channels": [
         {
           "slug": "cbs",
@@ -730,14 +730,14 @@
       "channels_raw": "CBS Sports Golazo Network, Telemundo, Paramount+, Amazon Prime Video, DirecTV Stream, Hulu + Live TV, Peacock Premium"
     },
     {
-      "id": "eng-premier-202601021230-afc-bournemouth-vs-aston-villa",
+      "id": "eng-premier-202701021230-afc-bournemouth-vs-aston-villa",
       "competition": "eng-premier",
       "home": "AFC Bournemouth",
       "away": "Aston Villa",
       "home_slug": "afc-bournemouth",
       "away_slug": "aston-villa",
-      "kickoff_utc": "2026-01-02T17:30:00.000Z",
-      "kickoff_et": "2026-01-02T12:30",
+      "kickoff_utc": "2027-01-02T17:30:00.000Z",
+      "kickoff_et": "2027-01-02T12:30",
       "channels": [
         {
           "slug": "nbc",
@@ -758,19 +758,29 @@
           "slug": "other:sling-blue",
           "label": "Sling Blue",
           "tier": 4
+        },
+        {
+          "slug": "other:hulu-live-tv",
+          "label": "Hulu + Live TV",
+          "tier": 4
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
         }
       ],
-      "channels_raw": "NBC, Universo, DirecTV Stream, Sling Blue"
+      "channels_raw": "NBC, Universo, DirecTV Stream, Sling Blue, Hulu + Live TV, Peacock Premium"
     },
     {
-      "id": "esp-laliga-202601021230-real-sociedad-vs-osasuna",
+      "id": "esp-laliga-202701021230-real-sociedad-vs-osasuna",
       "competition": "esp-laliga",
       "home": "Real Sociedad",
       "away": "Osasuna",
       "home_slug": "real-sociedad",
       "away_slug": "osasuna",
-      "kickoff_utc": "2026-01-02T17:30:00.000Z",
-      "kickoff_et": "2026-01-02T12:30",
+      "kickoff_utc": "2027-01-02T17:30:00.000Z",
+      "kickoff_et": "2027-01-02T12:30",
       "channels": [
         {
           "slug": "espn-plus",
@@ -781,14 +791,14 @@
       "channels_raw": "ESPN+"
     },
     {
-      "id": "ita-seriea-202601021445-monza-vs-ac-milan",
+      "id": "ita-seriea-202701021445-monza-vs-ac-milan",
       "competition": "ita-seriea",
       "home": "Monza",
       "away": "AC Milan",
       "home_slug": "monza",
       "away_slug": "ac-milan",
-      "kickoff_utc": "2026-01-02T19:45:00.000Z",
-      "kickoff_et": "2026-01-02T14:45",
+      "kickoff_utc": "2027-01-02T19:45:00.000Z",
+      "kickoff_et": "2027-01-02T14:45",
       "channels": [
         {
           "slug": "paramount",
@@ -819,14 +829,14 @@
       "channels_raw": "Paramount+, Telemundo, DirecTV Stream, Hulu + Live TV, Peacock Premium"
     },
     {
-      "id": "esp-laliga-202601021500-espanyol-vs-barcelona",
+      "id": "esp-laliga-202701021500-espanyol-vs-barcelona",
       "competition": "esp-laliga",
       "home": "Espanyol",
       "away": "Barcelona",
       "home_slug": "espanyol",
       "away_slug": "barcelona",
-      "kickoff_utc": "2026-01-02T20:00:00.000Z",
-      "kickoff_et": "2026-01-02T15:00",
+      "kickoff_utc": "2027-01-02T20:00:00.000Z",
+      "kickoff_et": "2027-01-02T15:00",
       "channels": [
         {
           "slug": "espn-plus",
@@ -837,14 +847,14 @@
       "channels_raw": "ESPN+"
     },
     {
-      "id": "por-primeira-202601021530-sporting-cp-vs-santa-clara",
+      "id": "por-primeira-202701021530-sporting-cp-vs-santa-clara",
       "competition": "por-primeira",
       "home": "Sporting CP",
       "away": "Santa Clara",
       "home_slug": "sporting-cp",
       "away_slug": "santa-clara",
-      "kickoff_utc": "2026-01-02T20:30:00.000Z",
-      "kickoff_et": "2026-01-02T15:30",
+      "kickoff_utc": "2027-01-02T20:30:00.000Z",
+      "kickoff_et": "2027-01-02T15:30",
       "channels": [
         {
           "slug": "bein",
@@ -855,14 +865,14 @@
       "channels_raw": "beIN SPORTS Connect"
     },
     {
-      "id": "ita-seriea-202601030630-inter-milan-vs-sassuolo",
+      "id": "ita-seriea-202701030630-inter-milan-vs-sassuolo",
       "competition": "ita-seriea",
       "home": "Inter Milan",
       "away": "Sassuolo",
       "home_slug": "inter-milan",
       "away_slug": "sassuolo",
-      "kickoff_utc": "2026-01-03T11:30:00.000Z",
-      "kickoff_et": "2026-01-03T06:30",
+      "kickoff_utc": "2027-01-03T11:30:00.000Z",
+      "kickoff_et": "2027-01-03T06:30",
       "channels": [
         {
           "slug": "cbssn",
@@ -898,14 +908,14 @@
       "channels_raw": "CBS Sports Network, Universo, Paramount+, DirecTV Stream, Hulu + Live TV, Peacock Premium"
     },
     {
-      "id": "esp-laliga-202601030800-villarreal-vs-sevilla-fc",
+      "id": "esp-laliga-202701030800-villarreal-vs-sevilla-fc",
       "competition": "esp-laliga",
       "home": "Villarreal",
       "away": "Sevilla FC",
       "home_slug": "villarreal",
       "away_slug": "sevilla-fc",
-      "kickoff_utc": "2026-01-03T13:00:00.000Z",
-      "kickoff_et": "2026-01-03T08:00",
+      "kickoff_utc": "2027-01-03T13:00:00.000Z",
+      "kickoff_et": "2027-01-03T08:00",
       "channels": [
         {
           "slug": "espn-plus",
@@ -931,14 +941,14 @@
       "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
     },
     {
-      "id": "eng-premier-202601030900-chelsea-vs-newcastle-united",
+      "id": "eng-premier-202701030900-chelsea-vs-newcastle-united",
       "competition": "eng-premier",
       "home": "Chelsea",
       "away": "Newcastle United",
       "home_slug": "chelsea",
       "away_slug": "newcastle-united",
-      "kickoff_utc": "2026-01-03T14:00:00.000Z",
-      "kickoff_et": "2026-01-03T09:00",
+      "kickoff_utc": "2027-01-03T14:00:00.000Z",
+      "kickoff_et": "2027-01-03T09:00",
       "channels": [
         {
           "slug": "usa",
@@ -969,14 +979,14 @@
       "channels_raw": "USA Network, Universo, DirecTV Stream, Sling Blue, Hulu + Live TV"
     },
     {
-      "id": "ita-seriea-202601030900-udinese-vs-atalanta",
+      "id": "ita-seriea-202701030900-udinese-vs-atalanta",
       "competition": "ita-seriea",
       "home": "Udinese",
       "away": "Atalanta",
       "home_slug": "udinese",
       "away_slug": "atalanta",
-      "kickoff_utc": "2026-01-03T14:00:00.000Z",
-      "kickoff_et": "2026-01-03T09:00",
+      "kickoff_utc": "2027-01-03T14:00:00.000Z",
+      "kickoff_et": "2027-01-03T09:00",
       "channels": [
         {
           "slug": "cbssn",
@@ -1007,14 +1017,14 @@
       "channels_raw": "CBS Sports Network, Paramount+, DirecTV Stream, Hulu + Live TV, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601030900-como-1907-vs-lecce",
+      "id": "ita-seriea-202701030900-como-1907-vs-lecce",
       "competition": "ita-seriea",
       "home": "Como 1907",
       "away": "Lecce",
       "home_slug": "como-1907",
       "away_slug": "lecce",
-      "kickoff_utc": "2026-01-03T14:00:00.000Z",
-      "kickoff_et": "2026-01-03T09:00",
+      "kickoff_utc": "2027-01-03T14:00:00.000Z",
+      "kickoff_et": "2027-01-03T09:00",
       "channels": [
         {
           "slug": "paramount",
@@ -1030,14 +1040,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "esp-laliga-202601031015-real-madrid-vs-getafe",
+      "id": "esp-laliga-202701031015-real-madrid-vs-getafe",
       "competition": "esp-laliga",
       "home": "Real Madrid",
       "away": "Getafe",
       "home_slug": "real-madrid",
       "away_slug": "getafe",
-      "kickoff_utc": "2026-01-03T15:15:00.000Z",
-      "kickoff_et": "2026-01-03T10:15",
+      "kickoff_utc": "2027-01-03T15:15:00.000Z",
+      "kickoff_et": "2027-01-03T10:15",
       "channels": [
         {
           "slug": "espn-plus",
@@ -1063,14 +1073,14 @@
       "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
     },
     {
-      "id": "eng-premier-202601031130-manchester-city-vs-tottenham-hotspur",
+      "id": "eng-premier-202701031130-manchester-city-vs-tottenham-hotspur",
       "competition": "eng-premier",
       "home": "Manchester City",
       "away": "Tottenham Hotspur",
       "home_slug": "manchester-city",
       "away_slug": "tottenham-hotspur",
-      "kickoff_utc": "2026-01-03T16:30:00.000Z",
-      "kickoff_et": "2026-01-03T11:30",
+      "kickoff_utc": "2027-01-03T16:30:00.000Z",
+      "kickoff_et": "2027-01-03T11:30",
       "channels": [
         {
           "slug": "other:nbcsn",
@@ -1086,14 +1096,14 @@
       "channels_raw": "NBCSN, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601031200-parma-vs-napoli",
+      "id": "ita-seriea-202701031200-parma-vs-napoli",
       "competition": "ita-seriea",
       "home": "Parma",
       "away": "Napoli",
       "home_slug": "parma",
       "away_slug": "napoli",
-      "kickoff_utc": "2026-01-03T17:00:00.000Z",
-      "kickoff_et": "2026-01-03T12:00",
+      "kickoff_utc": "2027-01-03T17:00:00.000Z",
+      "kickoff_et": "2027-01-03T12:00",
       "channels": [
         {
           "slug": "cbs",
@@ -1124,14 +1134,14 @@
       "channels_raw": "CBS Sports Golazo Network, Universo, Paramount+, Amazon Prime Video, Peacock Premium"
     },
     {
-      "id": "esp-laliga-202601031230-malaga-cf-vs-elche",
+      "id": "esp-laliga-202701031230-malaga-cf-vs-elche",
       "competition": "esp-laliga",
       "home": "Málaga CF",
       "away": "Elche",
       "home_slug": "malaga-cf",
       "away_slug": "elche",
-      "kickoff_utc": "2026-01-03T17:30:00.000Z",
-      "kickoff_et": "2026-01-03T12:30",
+      "kickoff_utc": "2027-01-03T17:30:00.000Z",
+      "kickoff_et": "2027-01-03T12:30",
       "channels": [
         {
           "slug": "espn-plus",
@@ -1142,14 +1152,14 @@
       "channels_raw": "ESPN+"
     },
     {
-      "id": "esp-laliga-202601031230-racing-de-santander-vs-athletic-bilbao",
+      "id": "esp-laliga-202701031230-racing-de-santander-vs-athletic-bilbao",
       "competition": "esp-laliga",
       "home": "Racing de Santander",
       "away": "Athletic Bilbao",
       "home_slug": "racing-de-santander",
       "away_slug": "athletic-bilbao",
-      "kickoff_utc": "2026-01-03T17:30:00.000Z",
-      "kickoff_et": "2026-01-03T12:30",
+      "kickoff_utc": "2027-01-03T17:30:00.000Z",
+      "kickoff_et": "2027-01-03T12:30",
       "channels": [
         {
           "slug": "espn-plus",
@@ -1175,14 +1185,14 @@
       "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
     },
     {
-      "id": "ita-seriea-202601031445-bologna-vs-juventus",
+      "id": "ita-seriea-202701031445-bologna-vs-juventus",
       "competition": "ita-seriea",
       "home": "Bologna",
       "away": "Juventus",
       "home_slug": "bologna",
       "away_slug": "juventus",
-      "kickoff_utc": "2026-01-03T19:45:00.000Z",
-      "kickoff_et": "2026-01-03T14:45",
+      "kickoff_utc": "2027-01-03T19:45:00.000Z",
+      "kickoff_et": "2027-01-03T14:45",
       "channels": [
         {
           "slug": "cbs",
@@ -1223,14 +1233,14 @@
       "channels_raw": "CBS Sports Golazo Network, Telemundo, Paramount+, Amazon Prime Video, DirecTV Stream, Hulu + Live TV, Peacock Premium"
     },
     {
-      "id": "esp-laliga-202601031500-celta-vigo-vs-deportivo-la-coruna",
+      "id": "esp-laliga-202701031500-celta-vigo-vs-deportivo-la-coruna",
       "competition": "esp-laliga",
       "home": "Celta Vigo",
       "away": "Deportivo La Coruña",
       "home_slug": "celta-vigo",
       "away_slug": "deportivo-la-coruna",
-      "kickoff_utc": "2026-01-03T20:00:00.000Z",
-      "kickoff_et": "2026-01-03T15:00",
+      "kickoff_utc": "2027-01-03T20:00:00.000Z",
+      "kickoff_et": "2027-01-03T15:00",
       "channels": [
         {
           "slug": "espn-plus",
@@ -1256,14 +1266,14 @@
       "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
     },
     {
-      "id": "esp-laliga-202601041500-real-betis-vs-alaves",
+      "id": "esp-laliga-202701041500-real-betis-vs-alaves",
       "competition": "esp-laliga",
       "home": "Real Betis",
       "away": "Alavés",
       "home_slug": "real-betis",
       "away_slug": "alaves",
-      "kickoff_utc": "2026-01-04T20:00:00.000Z",
-      "kickoff_et": "2026-01-04T15:00",
+      "kickoff_utc": "2027-01-04T20:00:00.000Z",
+      "kickoff_et": "2027-01-04T15:00",
       "channels": [
         {
           "slug": "espn-plus",
@@ -1289,14 +1299,14 @@
       "channels_raw": "ESPN+, ESPN Deportes, DirecTV Stream, Fubo Latino"
     },
     {
-      "id": "ita-seriea-202601051230-venezia-vs-as-roma",
+      "id": "ita-seriea-202701051230-venezia-vs-as-roma",
       "competition": "ita-seriea",
       "home": "Venezia",
       "away": "AS Roma",
       "home_slug": "venezia",
       "away_slug": "as-roma",
-      "kickoff_utc": "2026-01-05T17:30:00.000Z",
-      "kickoff_et": "2026-01-05T12:30",
+      "kickoff_utc": "2027-01-05T17:30:00.000Z",
+      "kickoff_et": "2027-01-05T12:30",
       "channels": [
         {
           "slug": "paramount",
@@ -1312,14 +1322,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601051230-genoa-vs-monza",
+      "id": "ita-seriea-202701051230-genoa-vs-monza",
       "competition": "ita-seriea",
       "home": "Genoa",
       "away": "Monza",
       "home_slug": "genoa",
       "away_slug": "monza",
-      "kickoff_utc": "2026-01-05T17:30:00.000Z",
-      "kickoff_et": "2026-01-05T12:30",
+      "kickoff_utc": "2027-01-05T17:30:00.000Z",
+      "kickoff_et": "2027-01-05T12:30",
       "channels": [
         {
           "slug": "paramount",
@@ -1335,14 +1345,121 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601051445-ac-milan-vs-fiorentina",
+      "id": "eng-premier-202701051430-arsenal-vs-brentford",
+      "competition": "eng-premier",
+      "home": "Arsenal",
+      "away": "Brentford",
+      "home_slug": "arsenal",
+      "away_slug": "brentford",
+      "kickoff_utc": "2027-01-05T19:30:00.000Z",
+      "kickoff_et": "2027-01-05T14:30",
+      "channels": [
+        {
+          "slug": "usa",
+          "label": "USA Network",
+          "tier": 2
+        },
+        {
+          "slug": "other:universo",
+          "label": "Universo",
+          "tier": 4
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "other:sling-blue",
+          "label": "Sling Blue",
+          "tier": 4
+        },
+        {
+          "slug": "other:hulu-live-tv",
+          "label": "Hulu + Live TV",
+          "tier": 4
+        }
+      ],
+      "channels_raw": "USA Network, Universo, DirecTV Stream, Sling Blue, Hulu + Live TV"
+    },
+    {
+      "id": "eng-premier-202701051430-nottingham-forest-vs-hull-city",
+      "competition": "eng-premier",
+      "home": "Nottingham Forest",
+      "away": "Hull City",
+      "home_slug": "nottingham-forest",
+      "away_slug": "hull-city",
+      "kickoff_utc": "2027-01-05T19:30:00.000Z",
+      "kickoff_et": "2027-01-05T14:30",
+      "channels": [
+        {
+          "slug": "other:nbcsn",
+          "label": "NBCSN",
+          "tier": 4
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "NBCSN, Peacock Premium"
+    },
+    {
+      "id": "eng-premier-202701051430-everton-vs-aston-villa",
+      "competition": "eng-premier",
+      "home": "Everton",
+      "away": "Aston Villa",
+      "home_slug": "everton",
+      "away_slug": "aston-villa",
+      "kickoff_utc": "2027-01-05T19:30:00.000Z",
+      "kickoff_et": "2027-01-05T14:30",
+      "channels": [
+        {
+          "slug": "other:nbcsn",
+          "label": "NBCSN",
+          "tier": 4
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "NBCSN, Peacock Premium"
+    },
+    {
+      "id": "eng-premier-202701051430-brighton-and-hove-albion-vs-afc-bournemouth",
+      "competition": "eng-premier",
+      "home": "Brighton & Hove Albion",
+      "away": "AFC Bournemouth",
+      "home_slug": "brighton-and-hove-albion",
+      "away_slug": "afc-bournemouth",
+      "kickoff_utc": "2027-01-05T19:30:00.000Z",
+      "kickoff_et": "2027-01-05T14:30",
+      "channels": [
+        {
+          "slug": "other:nbcsn",
+          "label": "NBCSN",
+          "tier": 4
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "NBCSN, Peacock Premium"
+    },
+    {
+      "id": "ita-seriea-202701051445-ac-milan-vs-fiorentina",
       "competition": "ita-seriea",
       "home": "AC Milan",
       "away": "Fiorentina",
       "home_slug": "ac-milan",
       "away_slug": "fiorentina",
-      "kickoff_utc": "2026-01-05T19:45:00.000Z",
-      "kickoff_et": "2026-01-05T14:45",
+      "kickoff_utc": "2027-01-05T19:45:00.000Z",
+      "kickoff_et": "2027-01-05T14:45",
       "channels": [
         {
           "slug": "paramount",
@@ -1358,14 +1475,37 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601060630-juventus-vs-torino",
+      "id": "eng-premier-202701051515-sunderland-vs-liverpool",
+      "competition": "eng-premier",
+      "home": "Sunderland",
+      "away": "Liverpool",
+      "home_slug": "sunderland",
+      "away_slug": "liverpool",
+      "kickoff_utc": "2027-01-05T20:15:00.000Z",
+      "kickoff_et": "2027-01-05T15:15",
+      "channels": [
+        {
+          "slug": "other:nbcsn",
+          "label": "NBCSN",
+          "tier": 4
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "NBCSN, Peacock Premium"
+    },
+    {
+      "id": "ita-seriea-202701060630-juventus-vs-torino",
       "competition": "ita-seriea",
       "home": "Juventus",
       "away": "Torino",
       "home_slug": "juventus",
       "away_slug": "torino",
-      "kickoff_utc": "2026-01-06T11:30:00.000Z",
-      "kickoff_et": "2026-01-06T06:30",
+      "kickoff_utc": "2027-01-06T11:30:00.000Z",
+      "kickoff_et": "2027-01-06T06:30",
       "channels": [
         {
           "slug": "paramount",
@@ -1381,14 +1521,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601060900-lecce-vs-parma",
+      "id": "ita-seriea-202701060900-lecce-vs-parma",
       "competition": "ita-seriea",
       "home": "Lecce",
       "away": "Parma",
       "home_slug": "lecce",
       "away_slug": "parma",
-      "kickoff_utc": "2026-01-06T14:00:00.000Z",
-      "kickoff_et": "2026-01-06T09:00",
+      "kickoff_utc": "2027-01-06T14:00:00.000Z",
+      "kickoff_et": "2027-01-06T09:00",
       "channels": [
         {
           "slug": "paramount",
@@ -1404,14 +1544,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601060900-frosinone-calcio-vs-bologna",
+      "id": "ita-seriea-202701060900-frosinone-calcio-vs-bologna",
       "competition": "ita-seriea",
       "home": "Frosinone Calcio",
       "away": "Bologna",
       "home_slug": "frosinone-calcio",
       "away_slug": "bologna",
-      "kickoff_utc": "2026-01-06T14:00:00.000Z",
-      "kickoff_et": "2026-01-06T09:00",
+      "kickoff_utc": "2027-01-06T14:00:00.000Z",
+      "kickoff_et": "2027-01-06T09:00",
       "channels": [
         {
           "slug": "paramount",
@@ -1427,14 +1567,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601061200-atalanta-vs-como-1907",
+      "id": "ita-seriea-202701061200-atalanta-vs-como-1907",
       "competition": "ita-seriea",
       "home": "Atalanta",
       "away": "Como 1907",
       "home_slug": "atalanta",
       "away_slug": "como-1907",
-      "kickoff_utc": "2026-01-06T17:00:00.000Z",
-      "kickoff_et": "2026-01-06T12:00",
+      "kickoff_utc": "2027-01-06T17:00:00.000Z",
+      "kickoff_et": "2027-01-06T12:00",
       "channels": [
         {
           "slug": "paramount",
@@ -1450,14 +1590,83 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601061445-lazio-vs-inter-milan",
+      "id": "eng-premier-202701061430-crystal-palace-vs-chelsea",
+      "competition": "eng-premier",
+      "home": "Crystal Palace",
+      "away": "Chelsea",
+      "home_slug": "crystal-palace",
+      "away_slug": "chelsea",
+      "kickoff_utc": "2027-01-06T19:30:00.000Z",
+      "kickoff_et": "2027-01-06T14:30",
+      "channels": [
+        {
+          "slug": "other:nbcsn",
+          "label": "NBCSN",
+          "tier": 4
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "NBCSN, Peacock Premium"
+    },
+    {
+      "id": "eng-premier-202701061430-fulham-vs-tottenham-hotspur",
+      "competition": "eng-premier",
+      "home": "Fulham",
+      "away": "Tottenham Hotspur",
+      "home_slug": "fulham",
+      "away_slug": "tottenham-hotspur",
+      "kickoff_utc": "2027-01-06T19:30:00.000Z",
+      "kickoff_et": "2027-01-06T14:30",
+      "channels": [
+        {
+          "slug": "other:nbcsn",
+          "label": "NBCSN",
+          "tier": 4
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "NBCSN, Peacock Premium"
+    },
+    {
+      "id": "eng-premier-202701061430-ipswich-town-vs-coventry-city",
+      "competition": "eng-premier",
+      "home": "Ipswich Town",
+      "away": "Coventry City",
+      "home_slug": "ipswich-town",
+      "away_slug": "coventry-city",
+      "kickoff_utc": "2027-01-06T19:30:00.000Z",
+      "kickoff_et": "2027-01-06T14:30",
+      "channels": [
+        {
+          "slug": "other:nbcsn",
+          "label": "NBCSN",
+          "tier": 4
+        },
+        {
+          "slug": "peacock",
+          "label": "Peacock",
+          "tier": 3
+        }
+      ],
+      "channels_raw": "NBCSN, Peacock Premium"
+    },
+    {
+      "id": "ita-seriea-202701061445-lazio-vs-inter-milan",
       "competition": "ita-seriea",
       "home": "Lazio",
       "away": "Inter Milan",
       "home_slug": "lazio",
       "away_slug": "inter-milan",
-      "kickoff_utc": "2026-01-06T19:45:00.000Z",
-      "kickoff_et": "2026-01-06T14:45",
+      "kickoff_utc": "2027-01-06T19:45:00.000Z",
+      "kickoff_et": "2027-01-06T14:45",
       "channels": [
         {
           "slug": "paramount",
@@ -1473,14 +1682,52 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601071230-sassuolo-vs-udinese",
+      "id": "eng-premier-202701061515-leeds-united-vs-manchester-city",
+      "competition": "eng-premier",
+      "home": "Leeds United",
+      "away": "Manchester City",
+      "home_slug": "leeds-united",
+      "away_slug": "manchester-city",
+      "kickoff_utc": "2027-01-06T20:15:00.000Z",
+      "kickoff_et": "2027-01-06T15:15",
+      "channels": [
+        {
+          "slug": "usa",
+          "label": "USA Network",
+          "tier": 2
+        },
+        {
+          "slug": "other:universo",
+          "label": "Universo",
+          "tier": 4
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "other:sling-blue",
+          "label": "Sling Blue",
+          "tier": 4
+        },
+        {
+          "slug": "other:hulu-live-tv",
+          "label": "Hulu + Live TV",
+          "tier": 4
+        }
+      ],
+      "channels_raw": "USA Network, Universo, DirecTV Stream, Sling Blue, Hulu + Live TV"
+    },
+    {
+      "id": "ita-seriea-202701071230-sassuolo-vs-udinese",
       "competition": "ita-seriea",
       "home": "Sassuolo",
       "away": "Udinese",
       "home_slug": "sassuolo",
       "away_slug": "udinese",
-      "kickoff_utc": "2026-01-07T17:30:00.000Z",
-      "kickoff_et": "2026-01-07T12:30",
+      "kickoff_utc": "2027-01-07T17:30:00.000Z",
+      "kickoff_et": "2027-01-07T12:30",
       "channels": [
         {
           "slug": "paramount",
@@ -1496,14 +1743,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601071445-napoli-vs-cagliari",
+      "id": "ita-seriea-202701071445-napoli-vs-cagliari",
       "competition": "ita-seriea",
       "home": "Napoli",
       "away": "Cagliari",
       "home_slug": "napoli",
       "away_slug": "cagliari",
-      "kickoff_utc": "2026-01-07T19:45:00.000Z",
-      "kickoff_et": "2026-01-07T14:45",
+      "kickoff_utc": "2027-01-07T19:45:00.000Z",
+      "kickoff_et": "2027-01-07T14:45",
       "channels": [
         {
           "slug": "paramount",
@@ -1519,14 +1766,52 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ger-bundesliga-202601081430-borussia-dortmund-vs-mainz",
+      "id": "eng-premier-202701071500-manchester-united-vs-newcastle-united",
+      "competition": "eng-premier",
+      "home": "Manchester United",
+      "away": "Newcastle United",
+      "home_slug": "manchester-united",
+      "away_slug": "newcastle-united",
+      "kickoff_utc": "2027-01-07T20:00:00.000Z",
+      "kickoff_et": "2027-01-07T15:00",
+      "channels": [
+        {
+          "slug": "usa",
+          "label": "USA Network",
+          "tier": 2
+        },
+        {
+          "slug": "other:universo",
+          "label": "Universo",
+          "tier": 4
+        },
+        {
+          "slug": "other:directv-stream",
+          "label": "DirecTV Stream",
+          "tier": 4
+        },
+        {
+          "slug": "other:sling-blue",
+          "label": "Sling Blue",
+          "tier": 4
+        },
+        {
+          "slug": "other:hulu-live-tv",
+          "label": "Hulu + Live TV",
+          "tier": 4
+        }
+      ],
+      "channels_raw": "USA Network, Universo, DirecTV Stream, Sling Blue, Hulu + Live TV"
+    },
+    {
+      "id": "ger-bundesliga-202701081430-borussia-dortmund-vs-mainz",
       "competition": "ger-bundesliga",
       "home": "Borussia Dortmund",
       "away": "Mainz",
       "home_slug": "borussia-dortmund",
       "away_slug": "mainz",
-      "kickoff_utc": "2026-01-08T19:30:00.000Z",
-      "kickoff_et": "2026-01-08T14:30",
+      "kickoff_utc": "2027-01-08T19:30:00.000Z",
+      "kickoff_et": "2027-01-08T14:30",
       "channels": [
         {
           "slug": "other:fandango",
@@ -1547,14 +1832,14 @@
       "channels_raw": "Fandango, Universo, Peacock Premium"
     },
     {
-      "id": "esp-laliga-202601081500-elche-vs-getafe",
+      "id": "esp-laliga-202701081500-elche-vs-getafe",
       "competition": "esp-laliga",
       "home": "Elche",
       "away": "Getafe",
       "home_slug": "elche",
       "away_slug": "getafe",
-      "kickoff_utc": "2026-01-08T20:00:00.000Z",
-      "kickoff_et": "2026-01-08T15:00",
+      "kickoff_utc": "2027-01-08T20:00:00.000Z",
+      "kickoff_et": "2027-01-08T15:00",
       "channels": [
         {
           "slug": "espn-plus",
@@ -1565,14 +1850,14 @@
       "channels_raw": "ESPN+"
     },
     {
-      "id": "esp-laliga-202601090800-atletico-madrid-vs-racing-de-santander",
+      "id": "esp-laliga-202701090800-atletico-madrid-vs-racing-de-santander",
       "competition": "esp-laliga",
       "home": "Atlético Madrid",
       "away": "Racing de Santander",
       "home_slug": "atletico-madrid",
       "away_slug": "racing-de-santander",
-      "kickoff_utc": "2026-01-09T13:00:00.000Z",
-      "kickoff_et": "2026-01-09T08:00",
+      "kickoff_utc": "2027-01-09T13:00:00.000Z",
+      "kickoff_et": "2027-01-09T08:00",
       "channels": [
         {
           "slug": "espn-plus",
@@ -1588,14 +1873,14 @@
       "channels_raw": "ESPN+, ESPN Deportes"
     },
     {
-      "id": "ita-seriea-202601090900-monza-vs-frosinone-calcio",
+      "id": "ita-seriea-202701090900-monza-vs-frosinone-calcio",
       "competition": "ita-seriea",
       "home": "Monza",
       "away": "Frosinone Calcio",
       "home_slug": "monza",
       "away_slug": "frosinone-calcio",
-      "kickoff_utc": "2026-01-09T14:00:00.000Z",
-      "kickoff_et": "2026-01-09T09:00",
+      "kickoff_utc": "2027-01-09T14:00:00.000Z",
+      "kickoff_et": "2027-01-09T09:00",
       "channels": [
         {
           "slug": "cbssn",
@@ -1631,14 +1916,14 @@
       "channels_raw": "CBS Sports Network, Universo, Paramount+, DirecTV Stream, Hulu + Live TV, Peacock Premium"
     },
     {
-      "id": "ger-bundesliga-202601090930-vfb-stuttgart-vs-fc-augsburg",
+      "id": "ger-bundesliga-202701090930-vfb-stuttgart-vs-fc-augsburg",
       "competition": "ger-bundesliga",
       "home": "VfB Stuttgart",
       "away": "FC Augsburg",
       "home_slug": "vfb-stuttgart",
       "away_slug": "fc-augsburg",
-      "kickoff_utc": "2026-01-09T14:30:00.000Z",
-      "kickoff_et": "2026-01-09T09:30",
+      "kickoff_utc": "2027-01-09T14:30:00.000Z",
+      "kickoff_et": "2027-01-09T09:30",
       "channels": [
         {
           "slug": "other:fandango",
@@ -1654,14 +1939,14 @@
       "channels_raw": "Fandango, Peacock Premium"
     },
     {
-      "id": "ger-bundesliga-202601090930-fc-koln-vs-sc-freiburg",
+      "id": "ger-bundesliga-202701090930-fc-koln-vs-sc-freiburg",
       "competition": "ger-bundesliga",
       "home": "FC Köln",
       "away": "SC Freiburg",
       "home_slug": "fc-koln",
       "away_slug": "sc-freiburg",
-      "kickoff_utc": "2026-01-09T14:30:00.000Z",
-      "kickoff_et": "2026-01-09T09:30",
+      "kickoff_utc": "2027-01-09T14:30:00.000Z",
+      "kickoff_et": "2027-01-09T09:30",
       "channels": [
         {
           "slug": "other:fandango",
@@ -1677,14 +1962,14 @@
       "channels_raw": "Fandango, Peacock Premium"
     },
     {
-      "id": "ger-bundesliga-202601090930-sc-paderborn-vs-rb-leipzig",
+      "id": "ger-bundesliga-202701090930-sc-paderborn-vs-rb-leipzig",
       "competition": "ger-bundesliga",
       "home": "SC Paderborn",
       "away": "RB Leipzig",
       "home_slug": "sc-paderborn",
       "away_slug": "rb-leipzig",
-      "kickoff_utc": "2026-01-09T14:30:00.000Z",
-      "kickoff_et": "2026-01-09T09:30",
+      "kickoff_utc": "2027-01-09T14:30:00.000Z",
+      "kickoff_et": "2027-01-09T09:30",
       "channels": [
         {
           "slug": "other:fandango",
@@ -1700,14 +1985,14 @@
       "channels_raw": "Fandango, Peacock Premium"
     },
     {
-      "id": "ger-bundesliga-202601090930-tsg-hoffenheim-vs-sv-elversberg",
+      "id": "ger-bundesliga-202701090930-tsg-hoffenheim-vs-sv-elversberg",
       "competition": "ger-bundesliga",
       "home": "TSG Hoffenheim",
       "away": "SV Elversberg",
       "home_slug": "tsg-hoffenheim",
       "away_slug": "sv-elversberg",
-      "kickoff_utc": "2026-01-09T14:30:00.000Z",
-      "kickoff_et": "2026-01-09T09:30",
+      "kickoff_utc": "2027-01-09T14:30:00.000Z",
+      "kickoff_et": "2027-01-09T09:30",
       "channels": [
         {
           "slug": "other:fandango",
@@ -1723,14 +2008,14 @@
       "channels_raw": "Fandango, Peacock Premium"
     },
     {
-      "id": "ger-bundesliga-202601090930-eintracht-frankfurt-vs-schalke-04",
+      "id": "ger-bundesliga-202701090930-eintracht-frankfurt-vs-schalke-04",
       "competition": "ger-bundesliga",
       "home": "Eintracht Frankfurt",
       "away": "Schalke 04",
       "home_slug": "eintracht-frankfurt",
       "away_slug": "schalke-04",
-      "kickoff_utc": "2026-01-09T14:30:00.000Z",
-      "kickoff_et": "2026-01-09T09:30",
+      "kickoff_utc": "2027-01-09T14:30:00.000Z",
+      "kickoff_et": "2027-01-09T09:30",
       "channels": [
         {
           "slug": "other:fandango",
@@ -1746,14 +2031,14 @@
       "channels_raw": "Fandango, Peacock Premium"
     },
     {
-      "id": "esp-laliga-202601091015-deportivo-la-coruna-vs-rayo-vallecano",
+      "id": "esp-laliga-202701091015-deportivo-la-coruna-vs-rayo-vallecano",
       "competition": "esp-laliga",
       "home": "Deportivo La Coruña",
       "away": "Rayo Vallecano",
       "home_slug": "deportivo-la-coruna",
       "away_slug": "rayo-vallecano",
-      "kickoff_utc": "2026-01-09T15:15:00.000Z",
-      "kickoff_et": "2026-01-09T10:15",
+      "kickoff_utc": "2027-01-09T15:15:00.000Z",
+      "kickoff_et": "2027-01-09T10:15",
       "channels": [
         {
           "slug": "espn-plus",
@@ -1769,14 +2054,14 @@
       "channels_raw": "ESPN+, ESPN Deportes"
     },
     {
-      "id": "ita-seriea-202601091200-as-roma-vs-ac-milan",
+      "id": "ita-seriea-202701091200-as-roma-vs-ac-milan",
       "competition": "ita-seriea",
       "home": "AS Roma",
       "away": "AC Milan",
       "home_slug": "as-roma",
       "away_slug": "ac-milan",
-      "kickoff_utc": "2026-01-09T17:00:00.000Z",
-      "kickoff_et": "2026-01-09T12:00",
+      "kickoff_utc": "2027-01-09T17:00:00.000Z",
+      "kickoff_et": "2027-01-09T12:00",
       "channels": [
         {
           "slug": "paramount",
@@ -1792,14 +2077,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ger-bundesliga-202601091230-borussia-monchengladbach-vs-bayern-munich",
+      "id": "ger-bundesliga-202701091230-borussia-monchengladbach-vs-bayern-munich",
       "competition": "ger-bundesliga",
       "home": "Borussia Mönchengladbach",
       "away": "Bayern Munich",
       "home_slug": "borussia-monchengladbach",
       "away_slug": "bayern-munich",
-      "kickoff_utc": "2026-01-09T17:30:00.000Z",
-      "kickoff_et": "2026-01-09T12:30",
+      "kickoff_utc": "2027-01-09T17:30:00.000Z",
+      "kickoff_et": "2027-01-09T12:30",
       "channels": [
         {
           "slug": "usa",
@@ -1835,14 +2120,14 @@
       "channels_raw": "USA Network, Universo, DirecTV Stream, Sling Blue, Hulu + Live TV, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601091445-bologna-vs-genoa",
+      "id": "ita-seriea-202701091445-bologna-vs-genoa",
       "competition": "ita-seriea",
       "home": "Bologna",
       "away": "Genoa",
       "home_slug": "bologna",
       "away_slug": "genoa",
-      "kickoff_utc": "2026-01-09T19:45:00.000Z",
-      "kickoff_et": "2026-01-09T14:45",
+      "kickoff_utc": "2027-01-09T19:45:00.000Z",
+      "kickoff_et": "2027-01-09T14:45",
       "channels": [
         {
           "slug": "paramount",
@@ -1858,14 +2143,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "esp-laliga-202601091500-real-madrid-vs-levante",
+      "id": "esp-laliga-202701091500-real-madrid-vs-levante",
       "competition": "esp-laliga",
       "home": "Real Madrid",
       "away": "Levante",
       "home_slug": "real-madrid",
       "away_slug": "levante",
-      "kickoff_utc": "2026-01-09T20:00:00.000Z",
-      "kickoff_et": "2026-01-09T15:00",
+      "kickoff_utc": "2027-01-09T20:00:00.000Z",
+      "kickoff_et": "2027-01-09T15:00",
       "channels": [
         {
           "slug": "espn-plus",
@@ -1876,14 +2161,14 @@
       "channels_raw": "ESPN+"
     },
     {
-      "id": "ita-seriea-202601100630-como-1907-vs-lazio",
+      "id": "ita-seriea-202701100630-como-1907-vs-lazio",
       "competition": "ita-seriea",
       "home": "Como 1907",
       "away": "Lazio",
       "home_slug": "como-1907",
       "away_slug": "lazio",
-      "kickoff_utc": "2026-01-10T11:30:00.000Z",
-      "kickoff_et": "2026-01-10T06:30",
+      "kickoff_utc": "2027-01-10T11:30:00.000Z",
+      "kickoff_et": "2027-01-10T06:30",
       "channels": [
         {
           "slug": "cbssn",
@@ -1919,14 +2204,14 @@
       "channels_raw": "CBS Sports Network, Universo, Paramount+, DirecTV Stream, Hulu + Live TV, Peacock Premium"
     },
     {
-      "id": "esp-laliga-202601100800-alaves-vs-real-sociedad",
+      "id": "esp-laliga-202701100800-alaves-vs-real-sociedad",
       "competition": "esp-laliga",
       "home": "Alavés",
       "away": "Real Sociedad",
       "home_slug": "alaves",
       "away_slug": "real-sociedad",
-      "kickoff_utc": "2026-01-10T13:00:00.000Z",
-      "kickoff_et": "2026-01-10T08:00",
+      "kickoff_utc": "2027-01-10T13:00:00.000Z",
+      "kickoff_et": "2027-01-10T08:00",
       "channels": [
         {
           "slug": "espn-plus",
@@ -1937,14 +2222,14 @@
       "channels_raw": "ESPN+"
     },
     {
-      "id": "ita-seriea-202601100900-fiorentina-vs-lecce",
+      "id": "ita-seriea-202701100900-fiorentina-vs-lecce",
       "competition": "ita-seriea",
       "home": "Fiorentina",
       "away": "Lecce",
       "home_slug": "fiorentina",
       "away_slug": "lecce",
-      "kickoff_utc": "2026-01-10T14:00:00.000Z",
-      "kickoff_et": "2026-01-10T09:00",
+      "kickoff_utc": "2027-01-10T14:00:00.000Z",
+      "kickoff_et": "2027-01-10T09:00",
       "channels": [
         {
           "slug": "paramount",
@@ -1960,14 +2245,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601100900-parma-vs-venezia",
+      "id": "ita-seriea-202701100900-parma-vs-venezia",
       "competition": "ita-seriea",
       "home": "Parma",
       "away": "Venezia",
       "home_slug": "parma",
       "away_slug": "venezia",
-      "kickoff_utc": "2026-01-10T14:00:00.000Z",
-      "kickoff_et": "2026-01-10T09:00",
+      "kickoff_utc": "2027-01-10T14:00:00.000Z",
+      "kickoff_et": "2027-01-10T09:00",
       "channels": [
         {
           "slug": "paramount",
@@ -1983,14 +2268,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ger-bundesliga-202601100930-werder-bremen-vs-fc-union-berlin",
+      "id": "ger-bundesliga-202701100930-werder-bremen-vs-fc-union-berlin",
       "competition": "ger-bundesliga",
       "home": "Werder Bremen",
       "away": "FC Union Berlin",
       "home_slug": "werder-bremen",
       "away_slug": "fc-union-berlin",
-      "kickoff_utc": "2026-01-10T14:30:00.000Z",
-      "kickoff_et": "2026-01-10T09:30",
+      "kickoff_utc": "2027-01-10T14:30:00.000Z",
+      "kickoff_et": "2027-01-10T09:30",
       "channels": [
         {
           "slug": "other:fandango",
@@ -2021,14 +2306,14 @@
       "channels_raw": "Fandango, Telemundo, DirecTV Stream, Hulu + Live TV, Peacock Premium"
     },
     {
-      "id": "esp-laliga-202601101015-espanyol-vs-real-betis",
+      "id": "esp-laliga-202701101015-espanyol-vs-real-betis",
       "competition": "esp-laliga",
       "home": "Espanyol",
       "away": "Real Betis",
       "home_slug": "espanyol",
       "away_slug": "real-betis",
-      "kickoff_utc": "2026-01-10T15:15:00.000Z",
-      "kickoff_et": "2026-01-10T10:15",
+      "kickoff_utc": "2027-01-10T15:15:00.000Z",
+      "kickoff_et": "2027-01-10T10:15",
       "channels": [
         {
           "slug": "espn-plus",
@@ -2039,14 +2324,14 @@
       "channels_raw": "ESPN+"
     },
     {
-      "id": "esp-laliga-202601101015-valencia-vs-malaga-cf",
+      "id": "esp-laliga-202701101015-valencia-vs-malaga-cf",
       "competition": "esp-laliga",
       "home": "Valencia",
       "away": "Málaga CF",
       "home_slug": "valencia",
       "away_slug": "malaga-cf",
-      "kickoff_utc": "2026-01-10T15:15:00.000Z",
-      "kickoff_et": "2026-01-10T10:15",
+      "kickoff_utc": "2027-01-10T15:15:00.000Z",
+      "kickoff_et": "2027-01-10T10:15",
       "channels": [
         {
           "slug": "espn-plus",
@@ -2062,14 +2347,14 @@
       "channels_raw": "ESPN+, ESPN Deportes"
     },
     {
-      "id": "ger-bundesliga-202601101130-hamburger-sv-vs-bayer-leverkusen",
+      "id": "ger-bundesliga-202701101130-hamburger-sv-vs-bayer-leverkusen",
       "competition": "ger-bundesliga",
       "home": "Hamburger SV",
       "away": "Bayer Leverkusen",
       "home_slug": "hamburger-sv",
       "away_slug": "bayer-leverkusen",
-      "kickoff_utc": "2026-01-10T16:30:00.000Z",
-      "kickoff_et": "2026-01-10T11:30",
+      "kickoff_utc": "2027-01-10T16:30:00.000Z",
+      "kickoff_et": "2027-01-10T11:30",
       "channels": [
         {
           "slug": "other:fandango",
@@ -2100,14 +2385,14 @@
       "channels_raw": "Fandango, Telemundo, DirecTV Stream, Hulu + Live TV, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601101200-torino-vs-atalanta",
+      "id": "ita-seriea-202701101200-torino-vs-atalanta",
       "competition": "ita-seriea",
       "home": "Torino",
       "away": "Atalanta",
       "home_slug": "torino",
       "away_slug": "atalanta",
-      "kickoff_utc": "2026-01-10T17:00:00.000Z",
-      "kickoff_et": "2026-01-10T12:00",
+      "kickoff_utc": "2027-01-10T17:00:00.000Z",
+      "kickoff_et": "2027-01-10T12:00",
       "channels": [
         {
           "slug": "paramount",
@@ -2123,14 +2408,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "esp-laliga-202601101230-athletic-bilbao-vs-villarreal",
+      "id": "esp-laliga-202701101230-athletic-bilbao-vs-villarreal",
       "competition": "esp-laliga",
       "home": "Athletic Bilbao",
       "away": "Villarreal",
       "home_slug": "athletic-bilbao",
       "away_slug": "villarreal",
-      "kickoff_utc": "2026-01-10T17:30:00.000Z",
-      "kickoff_et": "2026-01-10T12:30",
+      "kickoff_utc": "2027-01-10T17:30:00.000Z",
+      "kickoff_et": "2027-01-10T12:30",
       "channels": [
         {
           "slug": "espn-plus",
@@ -2146,14 +2431,32 @@
       "channels_raw": "ESPN+, ESPN Deportes"
     },
     {
-      "id": "ita-seriea-202601101445-inter-milan-vs-juventus",
+      "id": "por-primeira-202701101300-arouca-vs-benfica",
+      "competition": "por-primeira",
+      "home": "Arouca",
+      "away": "Benfica",
+      "home_slug": "arouca",
+      "away_slug": "benfica",
+      "kickoff_utc": "2027-01-10T18:00:00.000Z",
+      "kickoff_et": "2027-01-10T13:00",
+      "channels": [
+        {
+          "slug": "bein",
+          "label": "beIN Sports",
+          "tier": 2
+        }
+      ],
+      "channels_raw": "beIN SPORTS, beIN SPORTS en Español, beIN SPORTS Connect"
+    },
+    {
+      "id": "ita-seriea-202701101445-inter-milan-vs-juventus",
       "competition": "ita-seriea",
       "home": "Inter Milan",
       "away": "Juventus",
       "home_slug": "inter-milan",
       "away_slug": "juventus",
-      "kickoff_utc": "2026-01-10T19:45:00.000Z",
-      "kickoff_et": "2026-01-10T14:45",
+      "kickoff_utc": "2027-01-10T19:45:00.000Z",
+      "kickoff_et": "2027-01-10T14:45",
       "channels": [
         {
           "slug": "paramount",
@@ -2169,14 +2472,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "esp-laliga-202601101500-osasuna-vs-barcelona",
+      "id": "esp-laliga-202701101500-osasuna-vs-barcelona",
       "competition": "esp-laliga",
       "home": "Osasuna",
       "away": "Barcelona",
       "home_slug": "osasuna",
       "away_slug": "barcelona",
-      "kickoff_utc": "2026-01-10T20:00:00.000Z",
-      "kickoff_et": "2026-01-10T15:00",
+      "kickoff_utc": "2027-01-10T20:00:00.000Z",
+      "kickoff_et": "2027-01-10T15:00",
       "channels": [
         {
           "slug": "espn-plus",
@@ -2192,14 +2495,32 @@
       "channels_raw": "ESPN+, ESPN Deportes"
     },
     {
-      "id": "ita-seriea-202601111230-cagliari-vs-sassuolo",
+      "id": "por-primeira-202701101530-braga-vs-porto",
+      "competition": "por-primeira",
+      "home": "Braga",
+      "away": "Porto",
+      "home_slug": "braga",
+      "away_slug": "porto",
+      "kickoff_utc": "2027-01-10T20:30:00.000Z",
+      "kickoff_et": "2027-01-10T15:30",
+      "channels": [
+        {
+          "slug": "bein",
+          "label": "beIN Sports",
+          "tier": 2
+        }
+      ],
+      "channels_raw": "beIN SPORTS Connect, beIN SPORTS en Español"
+    },
+    {
+      "id": "ita-seriea-202701111230-cagliari-vs-sassuolo",
       "competition": "ita-seriea",
       "home": "Cagliari",
       "away": "Sassuolo",
       "home_slug": "cagliari",
       "away_slug": "sassuolo",
-      "kickoff_utc": "2026-01-11T17:30:00.000Z",
-      "kickoff_et": "2026-01-11T12:30",
+      "kickoff_utc": "2027-01-11T17:30:00.000Z",
+      "kickoff_et": "2027-01-11T12:30",
       "channels": [
         {
           "slug": "paramount",
@@ -2215,14 +2536,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601111445-udinese-vs-napoli",
+      "id": "ita-seriea-202701111445-udinese-vs-napoli",
       "competition": "ita-seriea",
       "home": "Udinese",
       "away": "Napoli",
       "home_slug": "udinese",
       "away_slug": "napoli",
-      "kickoff_utc": "2026-01-11T19:45:00.000Z",
-      "kickoff_et": "2026-01-11T14:45",
+      "kickoff_utc": "2027-01-11T19:45:00.000Z",
+      "kickoff_et": "2027-01-11T14:45",
       "channels": [
         {
           "slug": "paramount",
@@ -2238,14 +2559,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "esp-laliga-202601111500-sevilla-fc-vs-celta-vigo",
+      "id": "esp-laliga-202701111500-sevilla-fc-vs-celta-vigo",
       "competition": "esp-laliga",
       "home": "Sevilla FC",
       "away": "Celta Vigo",
       "home_slug": "sevilla-fc",
       "away_slug": "celta-vigo",
-      "kickoff_utc": "2026-01-11T20:00:00.000Z",
-      "kickoff_et": "2026-01-11T15:00",
+      "kickoff_utc": "2027-01-11T20:00:00.000Z",
+      "kickoff_et": "2027-01-11T15:00",
       "channels": [
         {
           "slug": "espn-plus",
@@ -2261,14 +2582,14 @@
       "channels_raw": "ESPN+, ESPN Deportes"
     },
     {
-      "id": "ger-bundesliga-202601121230-rb-leipzig-vs-vfb-stuttgart",
+      "id": "ger-bundesliga-202701121230-rb-leipzig-vs-vfb-stuttgart",
       "competition": "ger-bundesliga",
       "home": "RB Leipzig",
       "away": "VfB Stuttgart",
       "home_slug": "rb-leipzig",
       "away_slug": "vfb-stuttgart",
-      "kickoff_utc": "2026-01-12T17:30:00.000Z",
-      "kickoff_et": "2026-01-12T12:30",
+      "kickoff_utc": "2027-01-12T17:30:00.000Z",
+      "kickoff_et": "2027-01-12T12:30",
       "channels": [
         {
           "slug": "other:fandango",
@@ -2289,14 +2610,14 @@
       "channels_raw": "Fandango, Universo, Peacock Premium"
     },
     {
-      "id": "ger-bundesliga-202601121430-fc-koln-vs-borussia-dortmund",
+      "id": "ger-bundesliga-202701121430-fc-koln-vs-borussia-dortmund",
       "competition": "ger-bundesliga",
       "home": "FC Köln",
       "away": "Borussia Dortmund",
       "home_slug": "fc-koln",
       "away_slug": "borussia-dortmund",
-      "kickoff_utc": "2026-01-12T19:30:00.000Z",
-      "kickoff_et": "2026-01-12T14:30",
+      "kickoff_utc": "2027-01-12T19:30:00.000Z",
+      "kickoff_et": "2027-01-12T14:30",
       "channels": [
         {
           "slug": "other:fandango",
@@ -2317,14 +2638,14 @@
       "channels_raw": "Fandango, Universo, Peacock Premium"
     },
     {
-      "id": "ger-bundesliga-202601121430-mainz-vs-tsg-hoffenheim",
+      "id": "ger-bundesliga-202701121430-mainz-vs-tsg-hoffenheim",
       "competition": "ger-bundesliga",
       "home": "Mainz",
       "away": "TSG Hoffenheim",
       "home_slug": "mainz",
       "away_slug": "tsg-hoffenheim",
-      "kickoff_utc": "2026-01-12T19:30:00.000Z",
-      "kickoff_et": "2026-01-12T14:30",
+      "kickoff_utc": "2027-01-12T19:30:00.000Z",
+      "kickoff_et": "2027-01-12T14:30",
       "channels": [
         {
           "slug": "other:fandango",
@@ -2340,14 +2661,14 @@
       "channels_raw": "Fandango, Peacock Premium"
     },
     {
-      "id": "ger-bundesliga-202601121430-fc-augsburg-vs-borussia-monchengladbach",
+      "id": "ger-bundesliga-202701121430-fc-augsburg-vs-borussia-monchengladbach",
       "competition": "ger-bundesliga",
       "home": "FC Augsburg",
       "away": "Borussia Mönchengladbach",
       "home_slug": "fc-augsburg",
       "away_slug": "borussia-monchengladbach",
-      "kickoff_utc": "2026-01-12T19:30:00.000Z",
-      "kickoff_et": "2026-01-12T14:30",
+      "kickoff_utc": "2027-01-12T19:30:00.000Z",
+      "kickoff_et": "2027-01-12T14:30",
       "channels": [
         {
           "slug": "other:fandango",
@@ -2363,14 +2684,14 @@
       "channels_raw": "Fandango, Peacock Premium"
     },
     {
-      "id": "ger-bundesliga-202601131230-sv-elversberg-vs-eintracht-frankfurt",
+      "id": "ger-bundesliga-202701131230-sv-elversberg-vs-eintracht-frankfurt",
       "competition": "ger-bundesliga",
       "home": "SV Elversberg",
       "away": "Eintracht Frankfurt",
       "home_slug": "sv-elversberg",
       "away_slug": "eintracht-frankfurt",
-      "kickoff_utc": "2026-01-13T17:30:00.000Z",
-      "kickoff_et": "2026-01-13T12:30",
+      "kickoff_utc": "2027-01-13T17:30:00.000Z",
+      "kickoff_et": "2027-01-13T12:30",
       "channels": [
         {
           "slug": "other:fandango",
@@ -2391,14 +2712,14 @@
       "channels_raw": "Fandango, Universo, Peacock Premium"
     },
     {
-      "id": "ger-bundesliga-202601131430-bayern-munich-vs-bayer-leverkusen",
+      "id": "ger-bundesliga-202701131430-bayern-munich-vs-bayer-leverkusen",
       "competition": "ger-bundesliga",
       "home": "Bayern Munich",
       "away": "Bayer Leverkusen",
       "home_slug": "bayern-munich",
       "away_slug": "bayer-leverkusen",
-      "kickoff_utc": "2026-01-13T19:30:00.000Z",
-      "kickoff_et": "2026-01-13T14:30",
+      "kickoff_utc": "2027-01-13T19:30:00.000Z",
+      "kickoff_et": "2027-01-13T14:30",
       "channels": [
         {
           "slug": "usa",
@@ -2434,14 +2755,14 @@
       "channels_raw": "USA Network, Universo, DirecTV Stream, Sling Blue, Hulu + Live TV, Peacock Premium"
     },
     {
-      "id": "ger-bundesliga-202601131430-fc-union-berlin-vs-sc-paderborn",
+      "id": "ger-bundesliga-202701131430-fc-union-berlin-vs-sc-paderborn",
       "competition": "ger-bundesliga",
       "home": "FC Union Berlin",
       "away": "SC Paderborn",
       "home_slug": "fc-union-berlin",
       "away_slug": "sc-paderborn",
-      "kickoff_utc": "2026-01-13T19:30:00.000Z",
-      "kickoff_et": "2026-01-13T14:30",
+      "kickoff_utc": "2027-01-13T19:30:00.000Z",
+      "kickoff_et": "2027-01-13T14:30",
       "channels": [
         {
           "slug": "other:fandango",
@@ -2457,14 +2778,14 @@
       "channels_raw": "Fandango, Peacock Premium"
     },
     {
-      "id": "ger-bundesliga-202601131430-sc-freiburg-vs-hamburger-sv",
+      "id": "ger-bundesliga-202701131430-sc-freiburg-vs-hamburger-sv",
       "competition": "ger-bundesliga",
       "home": "SC Freiburg",
       "away": "Hamburger SV",
       "home_slug": "sc-freiburg",
       "away_slug": "hamburger-sv",
-      "kickoff_utc": "2026-01-13T19:30:00.000Z",
-      "kickoff_et": "2026-01-13T14:30",
+      "kickoff_utc": "2027-01-13T19:30:00.000Z",
+      "kickoff_et": "2027-01-13T14:30",
       "channels": [
         {
           "slug": "other:fandango",
@@ -2480,14 +2801,14 @@
       "channels_raw": "Fandango, Peacock Premium"
     },
     {
-      "id": "ger-bundesliga-202601141430-schalke-04-vs-werder-bremen",
+      "id": "ger-bundesliga-202701141430-schalke-04-vs-werder-bremen",
       "competition": "ger-bundesliga",
       "home": "Schalke 04",
       "away": "Werder Bremen",
       "home_slug": "schalke-04",
       "away_slug": "werder-bremen",
-      "kickoff_utc": "2026-01-14T19:30:00.000Z",
-      "kickoff_et": "2026-01-14T14:30",
+      "kickoff_utc": "2027-01-14T19:30:00.000Z",
+      "kickoff_et": "2027-01-14T14:30",
       "channels": [
         {
           "slug": "other:fandango",
@@ -2508,14 +2829,14 @@
       "channels_raw": "Fandango, Universo, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601151230-parma-vs-inter-milan",
+      "id": "ita-seriea-202701151230-parma-vs-inter-milan",
       "competition": "ita-seriea",
       "home": "Parma",
       "away": "Inter Milan",
       "home_slug": "parma",
       "away_slug": "inter-milan",
-      "kickoff_utc": "2026-01-15T17:30:00.000Z",
-      "kickoff_et": "2026-01-15T12:30",
+      "kickoff_utc": "2027-01-15T17:30:00.000Z",
+      "kickoff_et": "2027-01-15T12:30",
       "channels": [
         {
           "slug": "paramount",
@@ -2531,14 +2852,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601151445-atalanta-vs-as-roma",
+      "id": "ita-seriea-202701151445-atalanta-vs-as-roma",
       "competition": "ita-seriea",
       "home": "Atalanta",
       "away": "AS Roma",
       "home_slug": "atalanta",
       "away_slug": "as-roma",
-      "kickoff_utc": "2026-01-15T19:45:00.000Z",
-      "kickoff_et": "2026-01-15T14:45",
+      "kickoff_utc": "2027-01-15T19:45:00.000Z",
+      "kickoff_et": "2027-01-15T14:45",
       "channels": [
         {
           "slug": "paramount",
@@ -2554,14 +2875,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "eng-champ-202601151500-west-ham-united-vs-swansea-city",
+      "id": "eng-champ-202701151500-west-ham-united-vs-swansea-city",
       "competition": "eng-champ",
       "home": "West Ham United",
       "away": "Swansea City",
       "home_slug": "west-ham-united",
       "away_slug": "swansea-city",
-      "kickoff_utc": "2026-01-15T20:00:00.000Z",
-      "kickoff_et": "2026-01-15T15:00",
+      "kickoff_utc": "2027-01-15T20:00:00.000Z",
+      "kickoff_et": "2027-01-15T15:00",
       "channels": [
         {
           "slug": "paramount",
@@ -2572,14 +2893,14 @@
       "channels_raw": "Paramount+"
     },
     {
-      "id": "eng-champ-202601160730-wolverhampton-wanderers-vs-burnley",
+      "id": "eng-champ-202701160730-wolverhampton-wanderers-vs-burnley",
       "competition": "eng-champ",
       "home": "Wolverhampton Wanderers",
       "away": "Burnley",
       "home_slug": "wolverhampton-wanderers",
       "away_slug": "burnley",
-      "kickoff_utc": "2026-01-16T12:30:00.000Z",
-      "kickoff_et": "2026-01-16T07:30",
+      "kickoff_utc": "2027-01-16T12:30:00.000Z",
+      "kickoff_et": "2027-01-16T07:30",
       "channels": [
         {
           "slug": "paramount",
@@ -2590,14 +2911,14 @@
       "channels_raw": "Paramount+"
     },
     {
-      "id": "eng-champ-202601160730-queens-park-rangers-vs-birmingham-city",
+      "id": "eng-champ-202701160730-queens-park-rangers-vs-birmingham-city",
       "competition": "eng-champ",
       "home": "Queens Park Rangers",
       "away": "Birmingham City",
       "home_slug": "queens-park-rangers",
       "away_slug": "birmingham-city",
-      "kickoff_utc": "2026-01-16T12:30:00.000Z",
-      "kickoff_et": "2026-01-16T07:30",
+      "kickoff_utc": "2027-01-16T12:30:00.000Z",
+      "kickoff_et": "2027-01-16T07:30",
       "channels": [
         {
           "slug": "paramount",
@@ -2608,14 +2929,14 @@
       "channels_raw": "Paramount+"
     },
     {
-      "id": "ita-seriea-202601160900-cagliari-vs-como-1907",
+      "id": "ita-seriea-202701160900-cagliari-vs-como-1907",
       "competition": "ita-seriea",
       "home": "Cagliari",
       "away": "Como 1907",
       "home_slug": "cagliari",
       "away_slug": "como-1907",
-      "kickoff_utc": "2026-01-16T14:00:00.000Z",
-      "kickoff_et": "2026-01-16T09:00",
+      "kickoff_utc": "2027-01-16T14:00:00.000Z",
+      "kickoff_et": "2027-01-16T09:00",
       "channels": [
         {
           "slug": "paramount",
@@ -2631,14 +2952,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "eng-champ-202601161000-lincoln-city-vs-millwall",
+      "id": "eng-champ-202701161000-lincoln-city-vs-millwall",
       "competition": "eng-champ",
       "home": "Lincoln City",
       "away": "Millwall",
       "home_slug": "lincoln-city",
       "away_slug": "millwall",
-      "kickoff_utc": "2026-01-16T15:00:00.000Z",
-      "kickoff_et": "2026-01-16T10:00",
+      "kickoff_utc": "2027-01-16T15:00:00.000Z",
+      "kickoff_et": "2027-01-16T10:00",
       "channels": [
         {
           "slug": "paramount",
@@ -2649,14 +2970,14 @@
       "channels_raw": "Paramount+"
     },
     {
-      "id": "eng-champ-202601161000-cardiff-city-vs-middlesbrough",
+      "id": "eng-champ-202701161000-cardiff-city-vs-middlesbrough",
       "competition": "eng-champ",
       "home": "Cardiff City",
       "away": "Middlesbrough",
       "home_slug": "cardiff-city",
       "away_slug": "middlesbrough",
-      "kickoff_utc": "2026-01-16T15:00:00.000Z",
-      "kickoff_et": "2026-01-16T10:00",
+      "kickoff_utc": "2027-01-16T15:00:00.000Z",
+      "kickoff_et": "2027-01-16T10:00",
       "channels": [
         {
           "slug": "paramount",
@@ -2667,14 +2988,14 @@
       "channels_raw": "Paramount+"
     },
     {
-      "id": "eng-champ-202601161000-preston-north-end-vs-wrexham-afc",
+      "id": "eng-champ-202701161000-preston-north-end-vs-wrexham-afc",
       "competition": "eng-champ",
       "home": "Preston North End",
       "away": "Wrexham AFC",
       "home_slug": "preston-north-end",
       "away_slug": "wrexham-afc",
-      "kickoff_utc": "2026-01-16T15:00:00.000Z",
-      "kickoff_et": "2026-01-16T10:00",
+      "kickoff_utc": "2027-01-16T15:00:00.000Z",
+      "kickoff_et": "2027-01-16T10:00",
       "channels": [
         {
           "slug": "paramount",
@@ -2685,14 +3006,14 @@
       "channels_raw": "Paramount+"
     },
     {
-      "id": "eng-champ-202601161000-sheffield-united-vs-bristol-city",
+      "id": "eng-champ-202701161000-sheffield-united-vs-bristol-city",
       "competition": "eng-champ",
       "home": "Sheffield United",
       "away": "Bristol City",
       "home_slug": "sheffield-united",
       "away_slug": "bristol-city",
-      "kickoff_utc": "2026-01-16T15:00:00.000Z",
-      "kickoff_et": "2026-01-16T10:00",
+      "kickoff_utc": "2027-01-16T15:00:00.000Z",
+      "kickoff_et": "2027-01-16T10:00",
       "channels": [
         {
           "slug": "paramount",
@@ -2703,14 +3024,14 @@
       "channels_raw": "Paramount+"
     },
     {
-      "id": "eng-champ-202601161000-bolton-wanderers-vs-southampton",
+      "id": "eng-champ-202701161000-bolton-wanderers-vs-southampton",
       "competition": "eng-champ",
       "home": "Bolton Wanderers",
       "away": "Southampton",
       "home_slug": "bolton-wanderers",
       "away_slug": "southampton",
-      "kickoff_utc": "2026-01-16T15:00:00.000Z",
-      "kickoff_et": "2026-01-16T10:00",
+      "kickoff_utc": "2027-01-16T15:00:00.000Z",
+      "kickoff_et": "2027-01-16T10:00",
       "channels": [
         {
           "slug": "paramount",
@@ -2721,14 +3042,14 @@
       "channels_raw": "Paramount+"
     },
     {
-      "id": "ita-seriea-202601161200-lazio-vs-bologna",
+      "id": "ita-seriea-202701161200-lazio-vs-bologna",
       "competition": "ita-seriea",
       "home": "Lazio",
       "away": "Bologna",
       "home_slug": "lazio",
       "away_slug": "bologna",
-      "kickoff_utc": "2026-01-16T17:00:00.000Z",
-      "kickoff_et": "2026-01-16T12:00",
+      "kickoff_utc": "2027-01-16T17:00:00.000Z",
+      "kickoff_et": "2027-01-16T12:00",
       "channels": [
         {
           "slug": "paramount",
@@ -2744,14 +3065,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601161445-napoli-vs-fiorentina",
+      "id": "ita-seriea-202701161445-napoli-vs-fiorentina",
       "competition": "ita-seriea",
       "home": "Napoli",
       "away": "Fiorentina",
       "home_slug": "napoli",
       "away_slug": "fiorentina",
-      "kickoff_utc": "2026-01-16T19:45:00.000Z",
-      "kickoff_et": "2026-01-16T14:45",
+      "kickoff_utc": "2027-01-16T19:45:00.000Z",
+      "kickoff_et": "2027-01-16T14:45",
       "channels": [
         {
           "slug": "paramount",
@@ -2767,14 +3088,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601170630-lecce-vs-udinese",
+      "id": "ita-seriea-202701170630-lecce-vs-udinese",
       "competition": "ita-seriea",
       "home": "Lecce",
       "away": "Udinese",
       "home_slug": "lecce",
       "away_slug": "udinese",
-      "kickoff_utc": "2026-01-17T11:30:00.000Z",
-      "kickoff_et": "2026-01-17T06:30",
+      "kickoff_utc": "2027-01-17T11:30:00.000Z",
+      "kickoff_et": "2027-01-17T06:30",
       "channels": [
         {
           "slug": "paramount",
@@ -2790,14 +3111,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "eng-champ-202601170700-charlton-athletic-vs-watford",
+      "id": "eng-champ-202701170700-charlton-athletic-vs-watford",
       "competition": "eng-champ",
       "home": "Charlton Athletic",
       "away": "Watford",
       "home_slug": "charlton-athletic",
       "away_slug": "watford",
-      "kickoff_utc": "2026-01-17T12:00:00.000Z",
-      "kickoff_et": "2026-01-17T07:00",
+      "kickoff_utc": "2027-01-17T12:00:00.000Z",
+      "kickoff_et": "2027-01-17T07:00",
       "channels": [
         {
           "slug": "paramount",
@@ -2808,14 +3129,14 @@
       "channels_raw": "Paramount+"
     },
     {
-      "id": "ita-seriea-202601170900-sassuolo-vs-monza",
+      "id": "ita-seriea-202701170900-sassuolo-vs-monza",
       "competition": "ita-seriea",
       "home": "Sassuolo",
       "away": "Monza",
       "home_slug": "sassuolo",
       "away_slug": "monza",
-      "kickoff_utc": "2026-01-17T14:00:00.000Z",
-      "kickoff_et": "2026-01-17T09:00",
+      "kickoff_utc": "2027-01-17T14:00:00.000Z",
+      "kickoff_et": "2027-01-17T09:00",
       "channels": [
         {
           "slug": "paramount",
@@ -2831,14 +3152,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601171200-ac-milan-vs-torino",
+      "id": "ita-seriea-202701171200-ac-milan-vs-torino",
       "competition": "ita-seriea",
       "home": "AC Milan",
       "away": "Torino",
       "home_slug": "ac-milan",
       "away_slug": "torino",
-      "kickoff_utc": "2026-01-17T17:00:00.000Z",
-      "kickoff_et": "2026-01-17T12:00",
+      "kickoff_utc": "2027-01-17T17:00:00.000Z",
+      "kickoff_et": "2027-01-17T12:00",
       "channels": [
         {
           "slug": "paramount",
@@ -2854,14 +3175,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601171445-juventus-vs-genoa",
+      "id": "ita-seriea-202701171445-juventus-vs-genoa",
       "competition": "ita-seriea",
       "home": "Juventus",
       "away": "Genoa",
       "home_slug": "juventus",
       "away_slug": "genoa",
-      "kickoff_utc": "2026-01-17T19:45:00.000Z",
-      "kickoff_et": "2026-01-17T14:45",
+      "kickoff_utc": "2027-01-17T19:45:00.000Z",
+      "kickoff_et": "2027-01-17T14:45",
       "channels": [
         {
           "slug": "paramount",
@@ -2877,14 +3198,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601181445-venezia-vs-frosinone-calcio",
+      "id": "ita-seriea-202701181445-venezia-vs-frosinone-calcio",
       "competition": "ita-seriea",
       "home": "Venezia",
       "away": "Frosinone Calcio",
       "home_slug": "venezia",
       "away_slug": "frosinone-calcio",
-      "kickoff_utc": "2026-01-18T19:45:00.000Z",
-      "kickoff_et": "2026-01-18T14:45",
+      "kickoff_utc": "2027-01-18T19:45:00.000Z",
+      "kickoff_et": "2027-01-18T14:45",
       "channels": [
         {
           "slug": "paramount",
@@ -2900,14 +3221,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601221445-bologna-vs-atalanta",
+      "id": "ita-seriea-202701221445-bologna-vs-atalanta",
       "competition": "ita-seriea",
       "home": "Bologna",
       "away": "Atalanta",
       "home_slug": "bologna",
       "away_slug": "atalanta",
-      "kickoff_utc": "2026-01-22T19:45:00.000Z",
-      "kickoff_et": "2026-01-22T14:45",
+      "kickoff_utc": "2027-01-22T19:45:00.000Z",
+      "kickoff_et": "2027-01-22T14:45",
       "channels": [
         {
           "slug": "paramount",
@@ -2923,14 +3244,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601230900-lecce-vs-torino",
+      "id": "ita-seriea-202701230900-lecce-vs-torino",
       "competition": "ita-seriea",
       "home": "Lecce",
       "away": "Torino",
       "home_slug": "lecce",
       "away_slug": "torino",
-      "kickoff_utc": "2026-01-23T14:00:00.000Z",
-      "kickoff_et": "2026-01-23T09:00",
+      "kickoff_utc": "2027-01-23T14:00:00.000Z",
+      "kickoff_et": "2027-01-23T09:00",
       "channels": [
         {
           "slug": "paramount",
@@ -2946,14 +3267,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601230900-genoa-vs-parma",
+      "id": "ita-seriea-202701230900-genoa-vs-parma",
       "competition": "ita-seriea",
       "home": "Genoa",
       "away": "Parma",
       "home_slug": "genoa",
       "away_slug": "parma",
-      "kickoff_utc": "2026-01-23T14:00:00.000Z",
-      "kickoff_et": "2026-01-23T09:00",
+      "kickoff_utc": "2027-01-23T14:00:00.000Z",
+      "kickoff_et": "2027-01-23T09:00",
       "channels": [
         {
           "slug": "paramount",
@@ -2969,14 +3290,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601231200-inter-milan-vs-atalanta",
+      "id": "ita-seriea-202701231200-inter-milan-vs-atalanta",
       "competition": "ita-seriea",
       "home": "Inter Milan",
       "away": "Atalanta",
       "home_slug": "inter-milan",
       "away_slug": "atalanta",
-      "kickoff_utc": "2026-01-23T17:00:00.000Z",
-      "kickoff_et": "2026-01-23T12:00",
+      "kickoff_utc": "2027-01-23T17:00:00.000Z",
+      "kickoff_et": "2027-01-23T12:00",
       "channels": [
         {
           "slug": "paramount",
@@ -2992,14 +3313,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601231445-as-roma-vs-udinese",
+      "id": "ita-seriea-202701231445-as-roma-vs-udinese",
       "competition": "ita-seriea",
       "home": "AS Roma",
       "away": "Udinese",
       "home_slug": "as-roma",
       "away_slug": "udinese",
-      "kickoff_utc": "2026-01-23T19:45:00.000Z",
-      "kickoff_et": "2026-01-23T14:45",
+      "kickoff_utc": "2027-01-23T19:45:00.000Z",
+      "kickoff_et": "2027-01-23T14:45",
       "channels": [
         {
           "slug": "paramount",
@@ -3015,14 +3336,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601240630-fiorentina-vs-sassuolo",
+      "id": "ita-seriea-202701240630-fiorentina-vs-sassuolo",
       "competition": "ita-seriea",
       "home": "Fiorentina",
       "away": "Sassuolo",
       "home_slug": "fiorentina",
       "away_slug": "sassuolo",
-      "kickoff_utc": "2026-01-24T11:30:00.000Z",
-      "kickoff_et": "2026-01-24T06:30",
+      "kickoff_utc": "2027-01-24T11:30:00.000Z",
+      "kickoff_et": "2027-01-24T06:30",
       "channels": [
         {
           "slug": "paramount",
@@ -3038,14 +3359,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601240900-como-1907-vs-napoli",
+      "id": "ita-seriea-202701240900-como-1907-vs-napoli",
       "competition": "ita-seriea",
       "home": "Como 1907",
       "away": "Napoli",
       "home_slug": "como-1907",
       "away_slug": "napoli",
-      "kickoff_utc": "2026-01-24T14:00:00.000Z",
-      "kickoff_et": "2026-01-24T09:00",
+      "kickoff_utc": "2027-01-24T14:00:00.000Z",
+      "kickoff_et": "2027-01-24T09:00",
       "channels": [
         {
           "slug": "paramount",
@@ -3061,14 +3382,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601241200-frosinone-calcio-vs-ac-milan",
+      "id": "ita-seriea-202701241200-frosinone-calcio-vs-ac-milan",
       "competition": "ita-seriea",
       "home": "Frosinone Calcio",
       "away": "AC Milan",
       "home_slug": "frosinone-calcio",
       "away_slug": "ac-milan",
-      "kickoff_utc": "2026-01-24T17:00:00.000Z",
-      "kickoff_et": "2026-01-24T12:00",
+      "kickoff_utc": "2027-01-24T17:00:00.000Z",
+      "kickoff_et": "2027-01-24T12:00",
       "channels": [
         {
           "slug": "paramount",
@@ -3084,14 +3405,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601241445-juventus-vs-cagliari",
+      "id": "ita-seriea-202701241445-juventus-vs-cagliari",
       "competition": "ita-seriea",
       "home": "Juventus",
       "away": "Cagliari",
       "home_slug": "juventus",
       "away_slug": "cagliari",
-      "kickoff_utc": "2026-01-24T19:45:00.000Z",
-      "kickoff_et": "2026-01-24T14:45",
+      "kickoff_utc": "2027-01-24T19:45:00.000Z",
+      "kickoff_et": "2027-01-24T14:45",
       "channels": [
         {
           "slug": "paramount",
@@ -3107,14 +3428,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "ita-seriea-202601251445-monza-vs-lazio",
+      "id": "ita-seriea-202701251445-monza-vs-lazio",
       "competition": "ita-seriea",
       "home": "Monza",
       "away": "Lazio",
       "home_slug": "monza",
       "away_slug": "lazio",
-      "kickoff_utc": "2026-01-25T19:45:00.000Z",
-      "kickoff_et": "2026-01-25T14:45",
+      "kickoff_utc": "2027-01-25T19:45:00.000Z",
+      "kickoff_et": "2027-01-25T14:45",
       "channels": [
         {
           "slug": "paramount",
@@ -3130,14 +3451,14 @@
       "channels_raw": "Paramount+, Peacock Premium"
     },
     {
-      "id": "usa-mls-202602192000-inter-miami-cf-vs-fc-cincinnati",
+      "id": "usa-mls-202702192000-inter-miami-cf-vs-fc-cincinnati",
       "competition": "usa-mls",
       "home": "Inter Miami CF",
       "away": "FC Cincinnati",
       "home_slug": "inter-miami-cf",
       "away_slug": "fc-cincinnati",
-      "kickoff_utc": "2026-02-20T01:00:00.000Z",
-      "kickoff_et": "2026-02-19T20:00",
+      "kickoff_utc": "2027-02-20T01:00:00.000Z",
+      "kickoff_et": "2027-02-19T20:00",
       "channels": [
         {
           "slug": "apple",
@@ -3148,14 +3469,14 @@
       "channels_raw": "Apple TV"
     },
     {
-      "id": "usa-mls-202602201300-philadelphia-union-vs-chicago-fire-fc",
+      "id": "usa-mls-202702201300-philadelphia-union-vs-chicago-fire-fc",
       "competition": "usa-mls",
       "home": "Philadelphia Union",
       "away": "Chicago Fire FC",
       "home_slug": "philadelphia-union",
       "away_slug": "chicago-fire-fc",
-      "kickoff_utc": "2026-02-20T18:00:00.000Z",
-      "kickoff_et": "2026-02-20T13:00",
+      "kickoff_utc": "2027-02-20T18:00:00.000Z",
+      "kickoff_et": "2027-02-20T13:00",
       "channels": [
         {
           "slug": "apple",
@@ -3166,14 +3487,14 @@
       "channels_raw": "Apple TV"
     },
     {
-      "id": "usa-mls-202602201500-nashville-sc-vs-new-york-city-fc",
+      "id": "usa-mls-202702201500-nashville-sc-vs-new-york-city-fc",
       "competition": "usa-mls",
       "home": "Nashville SC",
       "away": "New York City FC",
       "home_slug": "nashville-sc",
       "away_slug": "new-york-city-fc",
-      "kickoff_utc": "2026-02-20T20:00:00.000Z",
-      "kickoff_et": "2026-02-20T15:00",
+      "kickoff_utc": "2027-02-20T20:00:00.000Z",
+      "kickoff_et": "2027-02-20T15:00",
       "channels": [
         {
           "slug": "apple",
@@ -3184,14 +3505,14 @@
       "channels_raw": "Apple TV"
     },
     {
-      "id": "usa-mls-202602201700-portland-timbers-vs-san-jose-earthquakes",
+      "id": "usa-mls-202702201700-portland-timbers-vs-san-jose-earthquakes",
       "competition": "usa-mls",
       "home": "Portland Timbers",
       "away": "San Jose Earthquakes",
       "home_slug": "portland-timbers",
       "away_slug": "san-jose-earthquakes",
-      "kickoff_utc": "2026-02-20T22:00:00.000Z",
-      "kickoff_et": "2026-02-20T17:00",
+      "kickoff_utc": "2027-02-20T22:00:00.000Z",
+      "kickoff_et": "2027-02-20T17:00",
       "channels": [
         {
           "slug": "apple",
@@ -3202,14 +3523,14 @@
       "channels_raw": "Apple TV"
     },
     {
-      "id": "usa-mls-202602201900-vancouver-whitecaps-vs-colorado-rapids",
+      "id": "usa-mls-202702201900-vancouver-whitecaps-vs-colorado-rapids",
       "competition": "usa-mls",
       "home": "Vancouver Whitecaps",
       "away": "Colorado Rapids",
       "home_slug": "vancouver-whitecaps",
       "away_slug": "colorado-rapids",
-      "kickoff_utc": "2026-02-21T00:00:00.000Z",
-      "kickoff_et": "2026-02-20T19:00",
+      "kickoff_utc": "2027-02-21T00:00:00.000Z",
+      "kickoff_et": "2027-02-20T19:00",
       "channels": [
         {
           "slug": "apple",
@@ -3220,14 +3541,14 @@
       "channels_raw": "Apple TV"
     },
     {
-      "id": "usa-mls-202602201900-atlanta-united-fc-vs-toronto-fc",
+      "id": "usa-mls-202702201900-atlanta-united-fc-vs-toronto-fc",
       "competition": "usa-mls",
       "home": "Atlanta United FC",
       "away": "Toronto FC",
       "home_slug": "atlanta-united-fc",
       "away_slug": "toronto-fc",
-      "kickoff_utc": "2026-02-21T00:00:00.000Z",
-      "kickoff_et": "2026-02-20T19:00",
+      "kickoff_utc": "2027-02-21T00:00:00.000Z",
+      "kickoff_et": "2027-02-20T19:00",
       "channels": [
         {
           "slug": "apple",
@@ -3238,14 +3559,14 @@
       "channels_raw": "Apple TV"
     },
     {
-      "id": "usa-mls-202602201900-orlando-city-sc-vs-new-england-revolution",
+      "id": "usa-mls-202702201900-orlando-city-sc-vs-new-england-revolution",
       "competition": "usa-mls",
       "home": "Orlando City SC",
       "away": "New England Revolution",
       "home_slug": "orlando-city-sc",
       "away_slug": "new-england-revolution",
-      "kickoff_utc": "2026-02-21T00:00:00.000Z",
-      "kickoff_et": "2026-02-20T19:00",
+      "kickoff_utc": "2027-02-21T00:00:00.000Z",
+      "kickoff_et": "2027-02-20T19:00",
       "channels": [
         {
           "slug": "apple",
@@ -3256,14 +3577,14 @@
       "channels_raw": "Apple TV"
     },
     {
-      "id": "usa-mls-202602202000-austin-fc-vs-fc-dallas",
+      "id": "usa-mls-202702202000-austin-fc-vs-fc-dallas",
       "competition": "usa-mls",
       "home": "Austin FC",
       "away": "FC Dallas",
       "home_slug": "austin-fc",
       "away_slug": "fc-dallas",
-      "kickoff_utc": "2026-02-21T01:00:00.000Z",
-      "kickoff_et": "2026-02-20T20:00",
+      "kickoff_utc": "2027-02-21T01:00:00.000Z",
+      "kickoff_et": "2027-02-20T20:00",
       "channels": [
         {
           "slug": "apple",
@@ -3274,14 +3595,14 @@
       "channels_raw": "Apple TV"
     },
     {
-      "id": "usa-mls-202602202000-houston-dynamo-vs-sporting-kansas-city",
+      "id": "usa-mls-202702202000-houston-dynamo-vs-sporting-kansas-city",
       "competition": "usa-mls",
       "home": "Houston Dynamo",
       "away": "Sporting Kansas City",
       "home_slug": "houston-dynamo",
       "away_slug": "sporting-kansas-city",
-      "kickoff_utc": "2026-02-21T01:00:00.000Z",
-      "kickoff_et": "2026-02-20T20:00",
+      "kickoff_utc": "2027-02-21T01:00:00.000Z",
+      "kickoff_et": "2027-02-20T20:00",
       "channels": [
         {
           "slug": "apple",
@@ -3292,14 +3613,14 @@
       "channels_raw": "Apple TV"
     },
     {
-      "id": "usa-mls-202602202200-la-galaxy-vs-st-louis-city-sc",
+      "id": "usa-mls-202702202200-la-galaxy-vs-st-louis-city-sc",
       "competition": "usa-mls",
       "home": "LA Galaxy",
       "away": "St. Louis City SC",
       "home_slug": "la-galaxy",
       "away_slug": "st-louis-city-sc",
-      "kickoff_utc": "2026-02-21T03:00:00.000Z",
-      "kickoff_et": "2026-02-20T22:00",
+      "kickoff_utc": "2027-02-21T03:00:00.000Z",
+      "kickoff_et": "2027-02-20T22:00",
       "channels": [
         {
           "slug": "apple",
@@ -3310,14 +3631,14 @@
       "channels_raw": "Apple TV"
     },
     {
-      "id": "usa-mls-202602211300-d-c-united-vs-new-york-red-bulls",
+      "id": "usa-mls-202702211300-d-c-united-vs-new-york-red-bulls",
       "competition": "usa-mls",
       "home": "D.C. United",
       "away": "New York Red Bulls",
       "home_slug": "d-c-united",
       "away_slug": "new-york-red-bulls",
-      "kickoff_utc": "2026-02-21T18:00:00.000Z",
-      "kickoff_et": "2026-02-21T13:00",
+      "kickoff_utc": "2027-02-21T18:00:00.000Z",
+      "kickoff_et": "2027-02-21T13:00",
       "channels": [
         {
           "slug": "apple",
@@ -3328,14 +3649,14 @@
       "channels_raw": "Apple TV"
     },
     {
-      "id": "usa-mls-202602211500-charlotte-fc-vs-montreal",
+      "id": "usa-mls-202702211500-charlotte-fc-vs-montreal",
       "competition": "usa-mls",
       "home": "Charlotte FC",
       "away": "Montréal",
       "home_slug": "charlotte-fc",
       "away_slug": "montreal",
-      "kickoff_utc": "2026-02-21T20:00:00.000Z",
-      "kickoff_et": "2026-02-21T15:00",
+      "kickoff_utc": "2027-02-21T20:00:00.000Z",
+      "kickoff_et": "2027-02-21T15:00",
       "channels": [
         {
           "slug": "apple",
@@ -3346,14 +3667,14 @@
       "channels_raw": "Apple TV"
     },
     {
-      "id": "usa-mls-202602211700-seattle-sounders-fc-vs-real-salt-lake",
+      "id": "usa-mls-202702211700-seattle-sounders-fc-vs-real-salt-lake",
       "competition": "usa-mls",
       "home": "Seattle Sounders FC",
       "away": "Real Salt Lake",
       "home_slug": "seattle-sounders-fc",
       "away_slug": "real-salt-lake",
-      "kickoff_utc": "2026-02-21T22:00:00.000Z",
-      "kickoff_et": "2026-02-21T17:00",
+      "kickoff_utc": "2027-02-21T22:00:00.000Z",
+      "kickoff_et": "2027-02-21T17:00",
       "channels": [
         {
           "slug": "apple",
@@ -3364,14 +3685,14 @@
       "channels_raw": "Apple TV"
     },
     {
-      "id": "usa-mls-202602211900-lafc-vs-san-diego-fc",
+      "id": "usa-mls-202702211900-lafc-vs-san-diego-fc",
       "competition": "usa-mls",
       "home": "LAFC",
       "away": "San Diego FC",
       "home_slug": "lafc",
       "away_slug": "san-diego-fc",
-      "kickoff_utc": "2026-02-22T00:00:00.000Z",
-      "kickoff_et": "2026-02-21T19:00",
+      "kickoff_utc": "2027-02-22T00:00:00.000Z",
+      "kickoff_et": "2027-02-21T19:00",
       "channels": [
         {
           "slug": "apple",
@@ -3383,8 +3704,8 @@
     }
   ],
   "teams_meta": {
-    "resolved_count": 101,
-    "missing_count": 28
+    "resolved_count": 104,
+    "missing_count": 29
   },
   "comps_meta": {
     "resolved_count": 23,

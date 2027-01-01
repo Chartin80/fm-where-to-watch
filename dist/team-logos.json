@@ -98,7 +98,7 @@
   "arouca": {
     "name": "Arouca",
     "missing": true,
-    "last_tried": "2026-09-15T15:22:44.928Z"
+    "last_tried": "2027-01-01T18:41:07.225Z"
   },
   "arsenal": {
     "name": "Arsenal",
@@ -905,7 +905,7 @@
     "name": "Frosinone Calcio",
     "title": "Frosinone Calcio",
     "missing": true,
-    "last_tried": "2026-12-02T08:23:55.944Z",
+    "last_tried": "2027-01-01T18:40:58.234Z",
     "error": "Request failed with status code 400"
   },
   "fulham": {
@@ -1419,7 +1419,7 @@
     "name": "Monza",
     "title": "AC Monza",
     "missing": true,
-    "last_tried": "2026-12-02T08:23:55.107Z",
+    "last_tried": "2027-01-01T18:40:59.032Z",
     "error": "Request failed with status code 400"
   },
   "moreirense": {
@@ -1912,14 +1912,14 @@
     "name": "SC Paderborn",
     "title": "SC Paderborn 07",
     "missing": true,
-    "last_tried": "2026-12-02T08:23:53.425Z",
+    "last_tried": "2027-01-01T18:41:00.625Z",
     "error": "Request failed with status code 400"
   },
   "schalke-04": {
     "name": "Schalke 04",
     "title": "FC Schalke 04",
     "missing": true,
-    "last_tried": "2026-12-02T08:23:56.782Z",
+    "last_tried": "2027-01-01T18:41:02.224Z",
     "error": "Request failed with status code 400"
   },
   "scu-torreense": {
@@ -2013,7 +2013,7 @@
     "name": "Sporting CP",
     "title": "Sporting CP",
     "missing": true,
-    "last_tried": "2026-12-02T08:23:54.264Z",
+    "last_tried": "2027-01-01T18:40:59.823Z",
     "error": "Request failed with status code 400"
   },
   "sporting-cristal": {
@@ -2069,7 +2069,7 @@
     "name": "SV Elversberg",
     "title": "SV Elversberg",
     "missing": true,
-    "last_tried": "2026-12-02T08:23:57.639Z",
+    "last_tried": "2027-01-01T18:41:01.417Z",
     "error": "Request failed with status code 400"
   },
   "swansea-city": {
@@ -2212,7 +2212,7 @@
     "name": "Venezia",
     "title": "Venezia FC",
     "missing": true,
-    "last_tried": "2026-12-02T08:23:58.478Z",
+    "last_tried": "2027-01-01T18:40:57.443Z",
     "error": "Request failed with status code 400"
   },
   "vfb-stuttgart": {
